@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T11:09:05.032499+00:00",
+  "updated_at": "2026-12-04T07:40:37.803107+00:00",
   "item_count": 152,
   "failures": [
     {
@@ -12,55 +12,730 @@
     {
       "category": "Crypto",
       "source": "The Block",
-      "title": "Upbit co-founder to resign over ‘excessive’ regulations blocking innovation in South Korea: report",
-      "link": "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619",
-      "summary": "He also cited the South Korean government's proposal to cap major shareholders' stake in crypto exchanges as another reason for his departure.",
-      "published": "2026-12-03T11:03:30+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Investing & Markets",
-      "source": "MarketWatch",
-      "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
-      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
-      "summary": "Anthropic, Microsoft and OpenAI among those saying organizations must beef up security now",
-      "published": "2026-12-03T10:48:00+00:00",
+      "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
+      "link": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
+      "summary": "Metaplanet withdrew its target of holding 100,000 BTC by the end of 2026 and the 2027 timeline for accumulating 210,000 BTC.",
+      "published": "2026-12-04T07:25:25+00:00",
       "feed_type": "official_or_site_feed"
     },
     {
       "category": "Crypto",
+      "source": "CoinDesk",
+      "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+      "link": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+      "summary": "",
+      "published": "2026-12-04T06:48:07+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "Reuters World",
+      "title": "Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5\" target=\"_blank\">Stocks drop as AI jitters return, bitcoin extends fall on encryption fear</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-04T06:38:47+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "Crypto",
+      "source": "CoinDesk",
+      "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+      "link": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+      "summary": "",
+      "published": "2026-12-04T06:05:43+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "Reuters World",
+      "title": "At least 62 killed in Indonesia's Papua riots since Tuesday, police say - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVU1xY1FpeG03SjZiWE9KanhoelZMem5yVklidEFCOGUzTndHN2ZsdFJ2alcwU1BiVmVVdEFiWERhcUhlbWM0ZWQyU21Xc2JOdGxXTFZsUFk0RlhMVTl5ZFFpVE9lUFlpM0dnUXF5UGxRM3cyR2xiSWlqdjhHRnF0N2tFMWZ6WXAyeHJGQVJ4azkzRzZVenZiWHYwRlJqc0VFakxhLUktYzI?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVU1xY1FpeG03SjZiWE9KanhoelZMem5yVklidEFCOGUzTndHN2ZsdFJ2alcwU1BiVmVVdEFiWERhcUhlbWM0ZWQyU21Xc2JOdGxXTFZsUFk0RlhMVTl5ZFFpVE9lUFlpM0dnUXF5UGxRM3cyR2xiSWlqdjhHRnF0N2tFMWZ6WXAyeHJGQVJ4azkzRzZVenZiWHYwRlJqc0VFakxhLUktYzI?oc=5\" target=\"_blank\">At least 62 killed in Indonesia's Papua riots since Tuesday, police say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-04T06:02:28+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "Crypto",
       "source": "The Block",
-      "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614",
-      "summary": "Elon Musk says Bitcoin remains safe \"for now\" after U.S. officials and tech giants urge faster post-quantum upgrades.",
-      "published": "2026-12-03T10:45:13+00:00",
+      "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
+      "summary": "In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more.",
+      "published": "2026-12-04T06:00:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "Reuters World",
+      "title": "Hong Kong court finds three guilty of model's gruesome murder - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3NfSENienlzQ282RVBCekY3bktMSEJYSEstai1sZ09ENnJYS09zSHBzYXR0enRuLTIwQXZGclBHSWIyTnJtN0VEQjdEOUJYY1JSVzhGaHh6NVdwR3NrTWhVUU9FTEVpMHJUMS1rZGZZeWhQS0stWG93MHVSOFNSN2VXLWJrQkRCckw3bEpaci12UTlkZzNqYThRaG56WjI1TkhnenZqbUw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3NfSENienlzQ282RVBCekY3bktMSEJYSEstai1sZ09ENnJYS09zSHBzYXR0enRuLTIwQXZGclBHSWIyTnJtN0VEQjdEOUJYY1JSVzhGaHh6NVdwR3NrTWhVUU9FTEVpMHJUMS1rZGZZeWhQS0stWG93MHVSOFNSN2VXLWJrQkRCckw3bEpaci12UTlkZzNqYThRaG56WjI1TkhnenZqbUw?oc=5\" target=\"_blank\">Hong Kong court finds three guilty of model's gruesome murder</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-04T05:41:15+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "Reuters World",
+      "title": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5\" target=\"_blank\">India central bank surprises with outsized 50-basis-point hike as inflation risks grow</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-04T05:10:38+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "Crypto",
+      "source": "CoinDesk",
+      "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+      "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+      "summary": "",
+      "published": "2026-12-04T04:53:55+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Crypto",
+      "source": "CoinDesk",
+      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+      "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+      "summary": "",
+      "published": "2026-12-04T04:16:22+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "Reuters World",
+      "title": "Japan court recognises overseas same-sex marriage in first-of-its-kind ruling, lawyers say - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT3loLWE3eFRHX19EakRiZWJZWEZYeXBxTWJSbnRuS0pTbHQxVFR2aW85a0UwbnVDTC1PUnEzc09SYWdlNUhrOGdJR1Q5MThrY2FubVhGLUZWNHNLOWxIVXNUSVZlOVBqM1RPUWtrRWswZjBDNlp0M29JZ1VLRFMyQjVjSEZKamRlOWhDZjg2eTFoTzAxNUZGQnBmMEJMTDVGU0NxTG9INnZ5VHlVWmpucWpOeHA4MjA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPT3loLWE3eFRHX19EakRiZWJZWEZYeXBxTWJSbnRuS0pTbHQxVFR2aW85a0UwbnVDTC1PUnEzc09SYWdlNUhrOGdJR1Q5MThrY2FubVhGLUZWNHNLOWxIVXNUSVZlOVBqM1RPUWtrRWswZjBDNlp0M29JZ1VLRFMyQjVjSEZKamRlOWhDZjg2eTFoTzAxNUZGQnBmMEJMTDVGU0NxTG9INnZ5VHlVWmpucWpOeHA4MjA?oc=5\" target=\"_blank\">Japan court recognises overseas same-sex marriage in first-of-its-kind ruling, lawyers say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-04T04:10:49+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "Reuters World",
+      "title": "Woolworths says cyber incident exposed database of 14 million member records - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOazdqd1VxYXI3eHV3NjdUX2JaSGV0YlhjY3Q1UjdQcVlQSHFWUFR2RnFkYUJHWXVxMkg1amM4LUozMjhYMnhPSFJqU0lkYkduR0Z6MTktTlA4d2tqOUEyS1VCTXBMLTVZR1FMaDdjSnBvWXBBUW94ZkVxS1JKYVg5d09iU3p0aU5lU0I2NU1zX0FYMUtEeEl5aWtpd1I1ZE5kbnNpa01BT2JfVXF5NXJrU1ExY2h0SU5fdFl3NDFuekRiTGxkMlFV?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOazdqd1VxYXI3eHV3NjdUX2JaSGV0YlhjY3Q1UjdQcVlQSHFWUFR2RnFkYUJHWXVxMkg1amM4LUozMjhYMnhPSFJqU0lkYkduR0Z6MTktTlA4d2tqOUEyS1VCTXBMLTVZR1FMaDdjSnBvWXBBUW94ZkVxS1JKYVg5d09iU3p0aU5lU0I2NU1zX0FYMUtEeEl5aWtpd1I1ZE5kbnNpa01BT2JfVXF5NXJrU1ExY2h0SU5fdFl3NDFuekRiTGxkMlFV?oc=5\" target=\"_blank\">Woolworths says cyber incident exposed database of 14 million member records</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-04T04:10:45+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "Reuters World",
+      "title": "US administration officials met with signers of AI accord on Thursday - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmlCZHBmU05kcnBVeU9TNXhCem93Si1feHRMN1FtN2JIRlVjbW1vTVROTzQ0MkVtVjhFMkl3S1Y5ZG1oX1RWZTN6aWR6bmZCNVFLbWNmODRzdHR4dXUybzUxR3YyYVRVSnFYZWFKQndEb2tiME1WQ1ZXTVZ1RV91LXNLbUNiM0FYZVpTQ09JWkZoMktQZHI3TDhHYkRxUW1BeHFsTFNDSmg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmlCZHBmU05kcnBVeU9TNXhCem93Si1feHRMN1FtN2JIRlVjbW1vTVROTzQ0MkVtVjhFMkl3S1Y5ZG1oX1RWZTN6aWR6bmZCNVFLbWNmODRzdHR4dXUybzUxR3YyYVRVSnFYZWFKQndEb2tiME1WQ1ZXTVZ1RV91LXNLbUNiM0FYZVpTQ09JWkZoMktQZHI3TDhHYkRxUW1BeHFsTFNDSmg?oc=5\" target=\"_blank\">US administration officials met with signers of AI accord on Thursday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-04T03:05:15+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "Music Production & DJ Industry",
+      "source": "EDM.com News",
+      "title": "How Framework Is Rethinking the Indoor Electronic Music Experience With re:frame Season Two",
+      "link": "https://edm.com/interviews/framework-reframe-season-two-interview-ceo-kobi-danan/",
+      "summary": "<p>After drawing more than 30,000 attendees in its inaugural season, Framework's re:frame is returning with an expanded calendar and a production overhaul designed to bring the scale of a festival into the intimacy of a nightclub.</p>\n<p>The post <a href=\"https://edm.com/interviews/framework-reframe-season-two-interview-ceo-kobi-danan/\">How Framework Is Rethinking the Indoor Electronic Music Experience With re:frame Season Two</a> appeared first on <a href=\"https://edm.com\">EDM</a>.</p>",
+      "published": "2026-12-04T02:45:29+00:00",
       "feed_type": "official_or_site_feed"
     },
     {
       "category": "Investing & Markets",
       "source": "MarketWatch",
-      "title": "Why Salesforce’s stock is falling hard in the wake of earnings",
-      "link": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
-      "summary": "Investors are concerned about slowing growth as sales projections for the current quarter come in light.",
-      "published": "2026-12-03T10:38:00+00:00",
+      "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+      "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+      "summary": "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
+      "published": "2026-12-04T02:34:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Investing & Markets",
+      "source": "MarketWatch",
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+      "published": "2026-12-04T01:45:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Investing & Markets",
+      "source": "MarketWatch",
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+      "published": "2026-12-04T01:30:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "Reuters World",
+      "title": "Rubio says Russia not serious about Ukraine peace deal, sources say - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1VsaGllRFRHQmhDYzQwM2VjQ282bzU5Z2puUXZUbmU0NkoydV9OUHRxWnJVLVdjbkdmakhpQ0thWDJHcHlvcmNOd0NHa0dxU0xxOUx2MnBMSG94V09oZ1BWeU5RMV9wU3pPV2pSemlYU2g0Vmhub2lycWJ6V1dwbDV6bXRudjkwbnJQRFBHUm1FQ2FEdXVIRGVHTnU1RjYzZkNtOE5VZE5Sc20wcHJKa2pZdFg4UQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1VsaGllRFRHQmhDYzQwM2VjQ282bzU5Z2puUXZUbmU0NkoydV9OUHRxWnJVLVdjbkdmakhpQ0thWDJHcHlvcmNOd0NHa0dxU0xxOUx2MnBMSG94V09oZ1BWeU5RMV9wU3pPV2pSemlYU2g0Vmhub2lycWJ6V1dwbDV6bXRudjkwbnJQRFBHUm1FQ2FEdXVIRGVHTnU1RjYzZkNtOE5VZE5Sc20wcHJKa2pZdFg4UQ?oc=5\" target=\"_blank\">Rubio says Russia not serious about Ukraine peace deal, sources say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-04T00:59:08+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "The War Zone",
+      "title": "USS George Washington Heading Home After Combat Deployment To The Middle East",
+      "link": "https://www.twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east",
+      "summary": "<p>Where the aircraft carriers are as of December 3, 2026.</p>\n<p>The post <a href=\"https://www.twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east\">USS George Washington Heading Home After Combat Deployment To The Middle East</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
+      "published": "2026-12-04T00:56:23+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "TechCrunch AI",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "published": "2026-12-04T00:35:52+00:00",
       "feed_type": "official_or_site_feed"
     },
     {
       "category": "Combat Operations & Modern Warfare",
-      "source": "Defense News",
-      "title": "US Army, European allies weaving ‘nation-to-nation kill web’ on NATO’s eastern flank",
-      "link": "https://www.defensenews.com/global/europe/2026/12/03/us-army-european-allies-weaving-nation-to-nation-kill-web-on-natos-eastern-flank/",
-      "summary": "“One thing that we’re very interested in is data,\" Maj. Gen. Christopher Norrie said at the LANDEURO conference. “One kill web, nation-to-nation across the eastern flank.”",
-      "published": "2026-12-03T10:33:01+00:00",
+      "source": "The War Zone",
+      "title": "Half-Price JASSM Cruise Missile That Can Be Ground-Launched Unveiled",
+      "link": "https://www.twz.com/air/half-price-jassm-cruise-missile-that-can-be-ground-launched-unveiled",
+      "summary": "<p>The new JASSM ACE, which can also be air-launched, reflects a surge in demand for cheaper stand-off strike weapons.</p>\n<p>The post <a href=\"https://www.twz.com/air/half-price-jassm-cruise-missile-that-can-be-ground-launched-unveiled\">Half-Price JASSM Cruise Missile That Can Be Ground-Launched Unveiled</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
+      "published": "2026-12-04T00:30:20+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Investing & Markets",
+      "source": "MarketWatch",
+      "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
+      "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+      "summary": "Roughly $4 out of every $10 in the S&amp;P 500 is riding directly on the AI buildout, according to one estimate",
+      "published": "2026-12-04T00:17:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "TechCrunch AI",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "published": "2026-12-04T00:14:12+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Investing & Markets",
+      "source": "MarketWatch",
+      "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+      "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
+      "summary": "Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.",
+      "published": "2026-12-03T23:23:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Investing & Markets",
+      "source": "MarketWatch",
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "published": "2026-12-03T23:15:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Investing & Markets",
+      "source": "MarketWatch",
+      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+      "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+      "published": "2026-12-03T23:00:00+00:00",
       "feed_type": "official_or_site_feed"
     },
     {
       "category": "AI & Technology",
       "source": "Ars Technica",
-      "title": "Amazon just broke its own record for the largest launch contract in history",
-      "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
-      "summary": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
-      "published": "2026-12-03T10:31:08+00:00",
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+      "published": "2026-12-03T22:46:16+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Investing & Markets",
+      "source": "MarketWatch",
+      "title": "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry",
+      "link": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories",
+      "summary": "GameStop has put a vast collection of consoles, games and other gear up for auction on eBay. As bids reach $100 million, some fans say the collection belongs in a museum instead.",
+      "published": "2026-12-03T22:45:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "Ars Technica",
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+      "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+      "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+      "published": "2026-12-03T22:27:30+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "TechCrunch AI",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "published": "2026-12-03T22:22:38+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Crypto",
+      "source": "The Block",
+      "title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
+      "link": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
+      "summary": "Mark Cuban says crypto failed to deliver new apps via smart contracts and is now dominated by DeFi, speculation and memecoins.",
+      "published": "2026-12-03T22:13:44+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Crypto",
+      "source": "CoinDesk",
+      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+      "summary": "",
+      "published": "2026-12-03T21:42:27+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "Ars Technica",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "published": "2026-12-03T21:38:30+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "Breaking Defense",
+      "title": "Army CTO urges industry teamwork to increase interoperability for modeling and simulation products",
+      "link": "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products/",
+      "summary": "<p><a href=\"https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"577\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/10109091-scaled-e1796329434855-1024x577.jpg\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>&#8220;Industry, my ask to you, is team with each other, come up with the collaborative solutions so that we can actually design, build, operate together and deploy it as fast as humanly possible to make sure it actually meets our training objectives,” Alex Miller said. </p>",
+      "published": "2026-12-03T21:21:25+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "Defense News",
+      "title": "US general discusses peacekeeping force in southern Gaza",
+      "link": "https://www.defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/",
+      "summary": "A U.S. general said the multinational peacekeeping force is ready to deploy up to 500 troops in the next 60 days to the area controlled by the Israeli military.",
+      "published": "2026-12-03T21:05:45+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "The War Zone",
+      "title": "Dozens of VAMPIRE Counter-Drone Laser Rocket Systems Heading To Mideast",
+      "link": "https://www.twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast",
+      "summary": "<p>The drone-killing APKWS rockets are being supplied to the Middle East as the result of savings accrued from a program to restock weapons provided to Ukraine.</p>\n<p>The post <a href=\"https://www.twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast\">Dozens of VAMPIRE Counter-Drone Laser Rocket Systems Heading To Mideast</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
+      "published": "2026-12-03T21:01:06+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Crypto",
+      "source": "The Block",
+      "title": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning",
+      "link": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
+      "summary": "JPMorgan said short covering and signs of easing ETF outflows could help bitcoin and gold recover in the near term.",
+      "published": "2026-12-03T20:46:17+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "Defense News",
+      "title": "US Army looks to transform commercial bulldozers for combat",
+      "link": "https://www.defensenews.com/land/2026/12/03/us-army-looks-to-transform-commercial-bulldozers-for-combat/",
+      "summary": "The U.S. Army has plans to transform medium-sized commercial bulldozers into combat engineer vehicles.",
+      "published": "2026-12-03T20:40:48+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "Ars Technica",
+      "title": "Two intact royal tombs discovered in Guatemalan jungle",
+      "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+      "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+      "published": "2026-12-03T20:35:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "Defense News",
+      "title": "US general outlines Gaza peacekeeping deployment of 500 troops",
+      "link": "https://www.defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
+      "summary": "Washington says although the International Stabilization Force is under U.S. command, no American forces will deploy to Gaza.",
+      "published": "2026-12-03T20:28:11+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Crypto",
+      "source": "The Block",
+      "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
+      "summary": "Major blockchain networks are speeding up efforts to protect their users and assets from AI-driven cryptographic threats.",
+      "published": "2026-12-03T20:25:42+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "Ars Technica",
+      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+      "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+      "summary": "Happy Rocky Day!",
+      "published": "2026-12-03T20:22:32+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Crypto",
+      "source": "The Block",
+      "title": "CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules",
+      "link": "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724",
+      "summary": "The CFTC is stepping in to regulate prediction markets, once again, to protect bettors from dishonest marketing.",
+      "published": "2026-12-03T20:12:56+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "Ars Technica",
+      "title": "Google gives Googlebook OS some much-needed attention in big December update",
+      "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+      "summary": "Google is addressing several notable pain points in its new laptop OS.",
+      "published": "2026-12-03T20:01:42+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "TechCrunch AI",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "published": "2026-12-03T19:59:55+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "TechCrunch AI",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "published": "2026-12-03T19:52:11+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "Ars Technica",
+      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+      "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+      "published": "2026-12-03T19:50:34+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "Ars Technica",
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+      "published": "2026-12-03T19:28:02+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "The War Zone",
+      "title": "China’s New Lightweight Stealth Fighter Aimed At The Export Market",
+      "link": "https://www.twz.com/air/chinas-new-lightweight-stealth-fighter-aimed-at-export-market",
+      "summary": "<p>The LDMF concept features crewed and uncrewed variants and could give Beijing a lower-cost stealthy export fighter.</p>\n<p>The post <a href=\"https://www.twz.com/air/chinas-new-lightweight-stealth-fighter-aimed-at-export-market\">China’s New Lightweight Stealth Fighter Aimed At The Export Market</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
+      "published": "2026-12-03T19:24:04+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "Breaking Defense",
+      "title": "Army’s Permissive Test Range Initiative off to ‘terrific start’ as service evaluates demand for  more ranges",
+      "link": "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges/",
+      "summary": "<p><a href=\"https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"576\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2025/08/gmars-08-03-release-hr-e1754399507509-1024x576.jpg\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>An official from ATEC said 150 companies have indicated they&#8217;d like to participate in the program, and thus far, the Army has completed around two dozen test actions and is gearing up to hold 93 more. </p>",
+      "published": "2026-12-03T19:21:43+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "The War Zone",
+      "title": "USAF ‘Fighter Drones’ Fly Cross-Country To Their First Large Scale Exercise",
+      "link": "https://www.twz.com/air/usaf-fighter-drones-fly-cross-country-to-their-first-large-scale-exercise",
+      "summary": "<p>Exercise Emerald Flag will offer a first-of-its-kind opportunity to pair USAF CCA drones with crewed fighters in a larger operational scenario.</p>\n<p>The post <a href=\"https://www.twz.com/air/usaf-fighter-drones-fly-cross-country-to-their-first-large-scale-exercise\">USAF &#8216;Fighter Drones&#8217; Fly Cross-Country To Their First Large Scale Exercise</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
+      "published": "2026-12-03T18:59:19+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Crypto",
+      "source": "CoinDesk",
+      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+      "link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+      "summary": "",
+      "published": "2026-12-03T18:27:37+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Investing & Markets",
+      "source": "Morningstar",
+      "title": "Bitcoin Plunges on AI-Driven Encryption Fears - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUm9NaFVJQUZUcEZGNWJFWkk2SEZxN294bC1BMUxHZTBHV0FmMDhJUVIxWllGVVkyeWJGVS1KWkVUWVVwSnNpdnJmVF9ESzJiRUN3M25ESmpOR04zYm1WZncwVjdTSDNBYXpmdjBvOGMxSHNQUjRZOGpvYW1ib0xkQXhXMG04TnY3Wk1ZcFB5azI?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNUm9NaFVJQUZUcEZGNWJFWkk2SEZxN294bC1BMUxHZTBHV0FmMDhJUVIxWllGVVkyeWJGVS1KWkVUWVVwSnNpdnJmVF9ESzJiRUN3M25ESmpOR04zYm1WZncwVjdTSDNBYXpmdjBvOGMxSHNQUjRZOGpvYW1ib0xkQXhXMG04TnY3Wk1ZcFB5azI?oc=5\" target=\"_blank\">Bitcoin Plunges on AI-Driven Encryption Fears</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morningstar</font>",
+      "published": "2026-12-03T18:03:50+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "Crypto",
+      "source": "The Block",
+      "title": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
+      "summary": "Bitcoin fell 15% after an NSA post-quantum cryptography warning. Saylor, CZ, the Winklevoss twins say it's a call to prepare, not a breach.",
+      "published": "2026-12-03T17:56:30+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "The War Zone",
+      "title": "How China’s Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall",
+      "link": "https://www.twz.com/air/how-chinas-stealth-technology-stacks-up-according-to-ex-air-force-secretary-frank-kendall",
+      "summary": "<p>Kendall, who made countering China his top priority, gives a sobering assessment of how serious to take the threat of China's growing stable of stealthy aircraft.</p>\n<p>The post <a href=\"https://www.twz.com/air/how-chinas-stealth-technology-stacks-up-according-to-ex-air-force-secretary-frank-kendall\">How China&#8217;s Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
+      "published": "2026-12-03T17:56:20+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "Breaking Defense",
+      "title": "Could Congress derail Trump’s plans for steam-powered catapults?",
+      "link": "https://breakingdefense.com/2026/12/could-congress-derail-trumps-plans-for-steam-powered-catapults/",
+      "summary": "<p><a href=\"https://breakingdefense.com/2026/12/could-congress-derail-trumps-plans-for-steam-powered-catapults/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"576\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/CRU44-pb-1-1024x576.png\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>Two key senators are pushing back on plans to abandon electromagnetic aircraft launch systems.</p>",
+      "published": "2026-12-03T17:55:39+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "Defense News",
+      "title": "US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says",
+      "link": "https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/",
+      "summary": "The Army is putting renewed emphasis on some of its most rudimentary soldiering skills, looking ahead to future battlefields where access to GPS and radio communications may no longer be a given.",
+      "published": "2026-12-03T17:51:13+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Crypto",
+      "source": "The Block",
+      "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+      "link": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+      "summary": "SEC Chair Paul Atkins has signalled that his agency is preparing to advance broader rulemaking for tokenized securities.",
+      "published": "2026-12-03T17:50:49+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "TechCrunch AI",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "published": "2026-12-03T17:36:34+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "Defense News",
+      "title": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
+      "link": "https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/",
+      "summary": "Defense leaders are working to secure legacy hardware amid an agency-wide push to ensure systems can withstand cyber threats.",
+      "published": "2026-12-03T17:26:22+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "Defense News",
+      "title": "How deepening ties between Russian-Chinese submarines could impact the US military",
+      "link": "https://www.defensenews.com/global/asia-pacific/2026/12/03/how-deepening-ties-between-russian-chinese-submarines-could-impact-the-us-military/",
+      "summary": "Recent submarine exercises suggest China and Russia could work together in a crisis or conflict in the Pacific.",
+      "published": "2026-12-03T17:16:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Crypto",
+      "source": "CoinDesk",
+      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+      "link": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+      "summary": "",
+      "published": "2026-12-03T17:03:38+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "The War Zone",
+      "title": "Turkey’s F-35 Comeback Bid Still Hinges On Getting Rid Of Russian S-400s",
+      "link": "https://www.twz.com/air/turkeys-f-35-comeback-bid-still-hinges-on-getting-rid-of-russian-s-400s",
+      "summary": "<p>Ankara’s path back to the stealth fighter remains complicated by the unresolved fate of its Russian-made air defense systems.</p>\n<p>The post <a href=\"https://www.twz.com/air/turkeys-f-35-comeback-bid-still-hinges-on-getting-rid-of-russian-s-400s\">Turkey’s F-35 Comeback Bid Still Hinges On Getting Rid Of Russian S-400s</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
+      "published": "2026-12-03T16:57:12+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "TechCrunch AI",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "published": "2026-12-03T16:40:08+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "Defense News",
+      "title": "US Air Force cloud breach underscores risks ahead of 2027 zero trust deadline",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/",
+      "summary": "The reported data breach of Cloud One, the U.S. Air Force enterprise cloud-computing platform, indicates that zero trust cybersecurity is a moving target, not an end state, experts say.",
+      "published": "2026-12-03T16:36:58+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "TechCrunch AI",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "published": "2026-12-03T16:27:49+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "Defense News",
+      "title": "NATO commanders see multi-domain operations as antidote to Russian way of war",
+      "link": "https://www.defensenews.com/global/europe/2026/12/03/nato-commanders-see-multi-domain-operations-as-antidote-to-russian-way-of-war/",
+      "summary": "“And we’re not the Russians who, quite frankly, are losing 30,000 soldiers every single month” in Ukraine, said U.S. Army Brig. Gen. Steven Carpenter.",
+      "published": "2026-12-03T16:10:12+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Music Production & DJ Industry",
+      "source": "EDM.com News",
+      "title": "Autumnal Archives: A Look Back at Framework’s Fabulous Fall 2026 Series",
+      "link": "https://edm.com/events/framework-fall-2026-series-recap/",
+      "summary": "<p>In three month's time, Framework took over multiple LA venues showcasing artists like HUGEL, PAWSA, Max Styler, and Adriatique.</p>\n<p>The post <a href=\"https://edm.com/events/framework-fall-2026-series-recap/\">Autumnal Archives: A Look Back at Framework&#8217;s Fabulous Fall 2026 Series</a> appeared first on <a href=\"https://edm.com\">EDM</a>.</p>",
+      "published": "2026-12-03T16:06:47+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Music Production & DJ Industry",
+      "source": "EDM.com News",
+      "title": "Uplifting Utopia: Dreamstate SoCal Elevates the Festival Experience by Embracing Everything Euphoric",
+      "link": "https://edm.com/events/dreamstate-socal-festival-2026-review/",
+      "summary": "<p>The waterfront fest featured sets by ARTBAT, Above &#38; Beyond, Dash Berlin, Vini Vici, and more.</p>\n<p>The post <a href=\"https://edm.com/events/dreamstate-socal-festival-2026-review/\">Uplifting Utopia: Dreamstate SoCal Elevates the Festival Experience by Embracing Everything Euphoric</a> appeared first on <a href=\"https://edm.com\">EDM</a>.</p>",
+      "published": "2026-12-03T16:06:14+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Music Production & DJ Industry",
+      "source": "EDM.com News",
+      "title": "Dampened Dancefloor: Seismic Dance Event’s 2026 Edition in Pictures",
+      "link": "https://edm.com/events/seismic-dance-event-2026-images/",
+      "summary": "<p>The Texas event canceled the third day of festivities after a heavy day of rainstorms.</p>\n<p>The post <a href=\"https://edm.com/events/seismic-dance-event-2026-images/\">Dampened Dancefloor: Seismic Dance Event&#8217;s 2026 Edition in Pictures</a> appeared first on <a href=\"https://edm.com\">EDM</a>.</p>",
+      "published": "2026-12-03T16:05:31+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Crypto",
+      "source": "CoinDesk",
+      "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
+      "summary": "",
+      "published": "2026-12-03T16:00:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "Breaking Defense",
+      "title": "NATO pushing ahead with Eastern Flank ‘kill web,’ US Army general says",
+      "link": "https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/",
+      "summary": "<p><a href=\"https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"575\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/IMG_20261203_085745377_HDR-scaled-e1796293797505-1024x575.jpg\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>&#8220;We&#8217;re using some very advanced tools now to speed our targeting,&#8221; said Maj. Gen. Christopher Norrie, Acting Commanding General, US Army Europe and Africa Command. </p>",
+      "published": "2026-12-03T15:55:01+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Weekly Deep Dive",
+      "source": "War on the Rocks",
+      "title": "Money, Machines, and Malice: The AI Race Against Ourselves",
+      "link": "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves/",
+      "summary": "<p>Michael Sulmeyer (Georgetown), Jennifer Hudleston (Cato), and Ben Buchanan (Johns Hopkins) spoke with Ryan about the implications of the AI race in terms of China, the NVIDIA/Jensen Huang Scandal, regulation, and more. An essential discussion for anyone interested in the future of &#8230; the world. This episode is brought to you by Air, the leader in enterprise readiness. Learn more about Air at https://warontherocks.com/air Image: Geekerwan via Wikimedia Commons</p>\n<p>The post <a href=\"https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves/\">Money, Machines, and Malice: The AI Race Against Ourselves</a> appeared first on <a href=\"https://warontherocks.com\">War on the Rocks</a>.</p>",
+      "published": "2026-12-03T15:11:23+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "Breaking Defense",
+      "title": "Anduril picks Ursa Major as second solid rocket motor source for mystery missile",
+      "link": "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/",
+      "summary": "<p><a href=\"https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"577\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/DSC05138-2-scaled-e1796306026638-1024x577.jpg\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>Under a &#8220;multimillion dollar contract,&#8221; Ursa will design and develop a mid-size solid rocket motor from scratch, the company&#8217;s president told Breaking Defense.</p>",
+      "published": "2026-12-03T14:00:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "MIT Technology Review",
+      "title": "Rethinking governance for AI at scale",
+      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;",
+      "published": "2026-12-03T14:00:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "MIT Technology Review",
+      "title": "Building for two complementary modes of AI work",
+      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;",
+      "published": "2026-12-03T14:00:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "The War Zone",
+      "title": "China’s Largest Publicly Disclosed Stealth Flying Wing Showcased At Zhuhai Airshow",
+      "link": "https://www.twz.com/news-features/chinas-largest-publicly-disclosed-stealth-flying-wing-showcased-at-zhuhai-airshow",
+      "summary": "<p>The CH-7 is expected to primarily be a surveillance platform, but could have a strike role, and might even be offered for export.</p>\n<p>The post <a href=\"https://www.twz.com/news-features/chinas-largest-publicly-disclosed-stealth-flying-wing-showcased-at-zhuhai-airshow\">China&#8217;s Largest Publicly Disclosed Stealth Flying Wing Showcased At Zhuhai Airshow</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
+      "published": "2026-12-03T13:26:41+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "MIT Technology Review",
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,&#8230;",
+      "published": "2026-12-03T13:10:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Combat Operations & Modern Warfare",
+      "source": "Breaking Defense",
+      "title": "Trump heads to Reagan: What to expect from the president, and the conference",
+      "link": "https://breakingdefense.com/2026/12/trump-heads-to-reagan-what-to-expect-from-the-president-and-the-conference/",
+      "summary": "<p><a href=\"https://breakingdefense.com/2026/12/trump-heads-to-reagan-what-to-expect-from-the-president-and-the-conference/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"576\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/02/tbo6-play-1-1024x576.png\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>Make sure you are prepped ahead of this weekend&#8217;s Reagan National Defense Forum.</p>",
+      "published": "2026-12-03T13:00:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Music Production & DJ Industry",
+      "source": "MusicTech",
+      "title": "Infinite Digits takes the “tediousness” out of sample chopping with fun sample mangler, NEMABREAK",
+      "link": "https://musictech.com/news/gear/nemabreak-vst/",
+      "summary": "<p><img alt=\"NEMABREAK VST\" class=\"attachment-full size-full wp-post-image\" height=\"1500\" src=\"https://musictech.com/wp-content/uploads/2026/12/NEMABREAK-VST.jpeg\" width=\"2000\" /></p>\n<p>NEMABREAK VST is available now, and you can use every feature in its free trial. If you want to remove the three source file limit, it's $19.</p>\n<p>The post <a href=\"https://musictech.com/news/gear/nemabreak-vst/\">Infinite Digits takes the “tediousness” out of sample chopping with fun sample mangler, NEMABREAK</a> appeared first on <a href=\"https://musictech.com\">MusicTech</a>.</p>",
+      "published": "2026-12-03T12:35:40+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Music Production & DJ Industry",
+      "source": "MusicTech",
+      "title": "The best new music plugins this week, free and paid",
+      "link": "https://musictech.com/news/gear/new-plugins-this-week/",
+      "summary": "<p><img alt=\"Telepathic Instruments Orchid V\" class=\"attachment-full size-full wp-post-image\" height=\"1500\" src=\"https://musictech.com/wp-content/uploads/2026/11/telepathic-hero-new@2000x1500.jpg\" width=\"2000\" /></p>\n<p>Software instruments, effects and mixing plugins – here’s everything fresh in the plugin marketplace this week.</p>\n<p>The post <a href=\"https://musictech.com/news/gear/new-plugins-this-week/\">The best new music plugins this week, free and paid</a> appeared first on <a href=\"https://musictech.com\">MusicTech</a>.</p>",
+      "published": "2026-12-03T12:30:52+00:00",
       "feed_type": "official_or_site_feed"
     },
     {
@@ -70,51 +745,6 @@
       "link": "https://breakingdefense.com/2026/12/dour-us-mood-over-military-leadership-and-slight-downtick-in-support-for-allies-reagan-poll/",
       "summary": "<p><a href=\"https://breakingdefense.com/2026/12/dour-us-mood-over-military-leadership-and-slight-downtick-in-support-for-allies-reagan-poll/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"577\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/09/GettyImages-2296053046-scaled-e1790098290514-1024x577.jpg\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>“The most concerning decline in the survey, from our perspective, is … the share of Americans who have a high level of trust and confidence in our military as an institution, [it] is down to 41 percent,” said Rachel Hoff, the Ronald Reagan Institute’s policy director.</p>",
       "published": "2026-12-03T10:30:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Crypto",
-      "source": "CoinDesk",
-      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-      "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-      "summary": "",
-      "published": "2026-12-03T10:27:34+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "Reuters World",
-      "title": "Germany summons Russian ambassador after Kyiv drone incident - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQczR3UmZWUnROUElreFBUOWZLbEZ2RE85Ty1PSVFkMDlDTTFPTlpPVl9fVG9MVjVpcWd4NWZlTU94RG9LTENZMG4zSnJPRldtcmZ4OVdtUW5EcUF1RkFBT2FyM2ZmZ0pMU0dtVmZiWDNmcDUxZGM5Q1YtVy1hYjhBVjJTdjFpWjRCZjBpMXpHY3E1a3RpNW9ZOGZhTHkteU9LOEVj?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQczR3UmZWUnROUElreFBUOWZLbEZ2RE85Ty1PSVFkMDlDTTFPTlpPVl9fVG9MVjVpcWd4NWZlTU94RG9LTENZMG4zSnJPRldtcmZ4OVdtUW5EcUF1RkFBT2FyM2ZmZ0pMU0dtVmZiWDNmcDUxZGM5Q1YtVy1hYjhBVjJTdjFpWjRCZjBpMXpHY3E1a3RpNW9ZOGZhTHkteU9LOEVj?oc=5\" target=\"_blank\">Germany summons Russian ambassador after Kyiv drone incident</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-03T10:01:12+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "Investing & Markets",
-      "source": "MarketWatch",
-      "title": "‘The Hunting Wives’ star Malin Akerman on the private disco in her new Connecticut home",
-      "link": "https://www.marketwatch.com/story/the-hunting-wives-star-malin-akerman-on-the-private-disco-in-her-new-connecticut-home-1745fe0f?mod=mw_rss_topstories",
-      "summary": "Malin Akerman has a private disco in her new Connecticut home, complete with a mixing deck and a smoke machine.",
-      "published": "2026-12-03T10:01:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Crypto",
-      "source": "CoinDesk",
-      "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
-      "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-      "summary": "",
-      "published": "2026-12-03T10:00:49+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Crypto",
-      "source": "The Block",
-      "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns",
-      "link": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
-      "summary": "Analysts linked the wave of transfers to the ongoing discussions of a potential AI-quantum computing threat to crypto.",
-      "published": "2026-12-03T09:55:28+00:00",
       "feed_type": "official_or_site_feed"
     },
     {
@@ -136,33 +766,6 @@
       "feed_type": "official_or_site_feed"
     },
     {
-      "category": "Crypto",
-      "source": "CoinDesk",
-      "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
-      "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
-      "summary": "",
-      "published": "2026-12-03T08:56:27+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "Defense News",
-      "title": "Estonia would halt Russian attack with heavy losses, IISS wargame finds",
-      "link": "https://www.defensenews.com/global/europe/2026/12/03/estonia-would-halt-russian-attack-with-heavy-losses-iiss-wargame-finds/",
-      "summary": "Estonia would be able to contain a Russian attack in 2029, though both sides would take heavy losses, a wargame conducted by the International Institute for Strategic Studies concluded.",
-      "published": "2026-12-03T08:32:14+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Crypto",
-      "source": "CoinDesk",
-      "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
-      "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
-      "summary": "",
-      "published": "2026-12-03T07:28:07+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
       "category": "Investing & Markets",
       "source": "Morning Brew",
       "title": "Spotify Wrapped shares the vibe of users’ listening locations, their Audio Twin, and more - Morning Brew",
@@ -172,220 +775,22 @@
       "feed_type": "google_news_fallback"
     },
     {
-      "category": "Crypto",
-      "source": "The Block",
-      "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
-      "link": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
-      "summary": "The loan comes ahead of Trump Media's proposed all-stock merger with fusion energy company TAE Technologies.",
-      "published": "2026-12-03T06:54:20+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Crypto",
-      "source": "CoinDesk",
-      "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
-      "link": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
-      "summary": "",
-      "published": "2026-12-03T06:46:21+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "Reuters World",
-      "title": "Denmark signs up to French nuclear deterrence as US ties fray - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMXNCQkhuZU5BQ25IM0dUTHZ6OVdtWW11LWI0YmtiWlpONjNtREFvV0VjM0ZhUTc4VXZ5dXBWRFpVZXd2YzBTbEdHTXJFSGl2Y19qbG5FaTZnQkhOMHB3OHNhR1BTNjUwXzBIQWtwYXhKRHNnTlhkQ00wa0dJcHpVVXp2SVNuN2tkTU1mQXVDRFFjWGdSeDR1a2R5OUVxOEh5Z1VNQUIwZGg0djRmRFNj?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNMXNCQkhuZU5BQ25IM0dUTHZ6OVdtWW11LWI0YmtiWlpONjNtREFvV0VjM0ZhUTc4VXZ5dXBWRFpVZXd2YzBTbEdHTXJFSGl2Y19qbG5FaTZnQkhOMHB3OHNhR1BTNjUwXzBIQWtwYXhKRHNnTlhkQ00wa0dJcHpVVXp2SVNuN2tkTU1mQXVDRFFjWGdSeDR1a2R5OUVxOEh5Z1VNQUIwZGg0djRmRFNj?oc=5\" target=\"_blank\">Denmark signs up to French nuclear deterrence as US ties fray</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-03T06:20:00+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "Crypto",
-      "source": "CoinDesk",
-      "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
-      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-      "summary": "",
-      "published": "2026-12-03T05:45:09+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Crypto",
-      "source": "The Block",
-      "title": "CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566",
-      "summary": "In today's newsletter, CryptoQuant warns of $50,000 bitcoin; OCC plans to examine World Liberty's USD1; and more.",
-      "published": "2026-12-03T05:40:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "Reuters World",
-      "title": "Russia hits Ukraine's Kharkiv, cargo vessels near Odesa - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdVJvUU9maHJlYUFZVGxOdEZ6SVozSktjSWVVeHE2Z051SUtuSnpFUko1cXdOVjBwd3BwWXR3WjBVeTF4SE91TWFLb0tXOVl3TWdSWWZpRlFodGxSZ2s4Mkdzc0pURFhvSTVVd19JNzVyMEdrOFZja2JNQTd2bF9MTEtLTlYxbjFPTm5USXBrUlNWelQxUVpNNWpaaw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNdVJvUU9maHJlYUFZVGxOdEZ6SVozSktjSWVVeHE2Z051SUtuSnpFUko1cXdOVjBwd3BwWXR3WjBVeTF4SE91TWFLb0tXOVl3TWdSWWZpRlFodGxSZ2s4Mkdzc0pURFhvSTVVd19JNzVyMEdrOFZja2JNQTd2bF9MTEtLTlYxbjFPTm5USXBrUlNWelQxUVpNNWpaaw?oc=5\" target=\"_blank\">Russia hits Ukraine's Kharkiv, cargo vessels near Odesa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-03T05:34:00+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "Reuters World",
-      "title": "Morning Bid: Nvidia slides as Jensen twists and Teter totters - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcjU2Z2VIckZRdWFoYWdLZTZObzlxRkY3THhWOUp6c0w3RXg3dUtEeV95Ti1mbnplLVE5ZlFwZDljeGlweXhYSVpKVXByb1B4bHhwREFSLUVfTVY1Wk9uTEJMNHJ6c2lFMFdvQnVMbk1DZ2xvTUo4V1dDeDRBZGwxVnUyZw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQcjU2Z2VIckZRdWFoYWdLZTZObzlxRkY3THhWOUp6c0w3RXg3dUtEeV95Ti1mbnplLVE5ZlFwZDljeGlweXhYSVpKVXByb1B4bHhwREFSLUVfTVY1Wk9uTEJMNHJ6c2lFMFdvQnVMbk1DZ2xvTUo4V1dDeDRBZGwxVnUyZw?oc=5\" target=\"_blank\">Morning Bid: Nvidia slides as Jensen twists and Teter totters</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-03T05:33:00+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "Crypto",
-      "source": "CoinDesk",
-      "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
-      "link": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
-      "summary": "",
-      "published": "2026-12-03T05:14:43+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
       "category": "Investing & Markets",
-      "source": "MarketWatch",
-      "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
-      "link": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
-      "summary": "We were planning to get married next fall, but I just got laid off and lost my health coverage. What are my options?",
-      "published": "2026-12-03T05:01:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "Reuters World",
-      "title": "US is not inviting IMF, World Bank heads to G20 summit, Bloomberg News reports - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVY5ajNiS3RfdnhqSlk2NDJqX2VTcHpOS1lqTEw5UjV0dGRiRGpwenJ0TTdrdGcyLWo5Q1lTemlDVzlpQlJmZVMtN2ViSDRiNWJSMERVWGdGSkNGaHZ4NGVDT3FoeTQyMG96Q21jenFzdXJ3RUZWQTIyTWZfVFRSZ2NyWXlfSW1vZlFNM2dTQ3ZJaGV6QThwdnNYV2NQQ0VTTGRKQTdoZTR1dlMxejM0Wm1JYVJldw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVY5ajNiS3RfdnhqSlk2NDJqX2VTcHpOS1lqTEw5UjV0dGRiRGpwenJ0TTdrdGcyLWo5Q1lTemlDVzlpQlJmZVMtN2ViSDRiNWJSMERVWGdGSkNGaHZ4NGVDT3FoeTQyMG96Q21jenFzdXJ3RUZWQTIyTWZfVFRSZ2NyWXlfSW1vZlFNM2dTQ3ZJaGV6QThwdnNYV2NQQ0VTTGRKQTdoZTR1dlMxejM0Wm1JYVJldw?oc=5\" target=\"_blank\">US is not inviting IMF, World Bank heads to G20 summit, Bloomberg News reports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-03T04:58:00+00:00",
+      "source": "Morning Brew",
+      "title": "Meta’s $299 AI device is here. Will anyone care? - Morning Brew",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQWFKcGJBdkduQnhCSkVqNTdTQUFzSFZ5Yk91R3FOd3RUOXlBVFliZEhZN0ZXMXFyR1U0akFncDhELXU5TEdOc0tZdnNYMGNrTFp6SExTQUVqNTlBOWk4b045QV9GZGxjV1VhRFVSUjhSM212MjhldlBHdEs2RktjYktqMGw4N0poZjI4?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQWFKcGJBdkduQnhCSkVqNTdTQUFzSFZ5Yk91R3FOd3RUOXlBVFliZEhZN0ZXMXFyR1U0akFncDhELXU5TEdOc0tZdnNYMGNrTFp6SExTQUVqNTlBOWk4b045QV9GZGxjV1VhRFVSUjhSM212MjhldlBHdEs2RktjYktqMGw4N0poZjI4?oc=5\" target=\"_blank\">Meta’s $299 AI device is here. Will anyone care?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morning Brew</font>",
+      "published": "2026-12-03T07:01:00+00:00",
       "feed_type": "google_news_fallback"
     },
     {
       "category": "Investing & Markets",
-      "source": "MarketWatch",
-      "title": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
-      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-      "published": "2026-12-03T04:36:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Crypto",
-      "source": "CoinDesk",
-      "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
-      "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
-      "summary": "",
-      "published": "2026-12-03T04:32:15+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "Reuters World",
-      "title": "China's BYD to increase investment in Hungary, expand bus factory - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTWI5S1I1TGRMUDZNcHBXeFR3QXJudzVGTEZka1VUalVFVGoySERFRUtUaGpsT2hvZlUtYy01eGpac0ZpRGRiM2dZbWFacHRrM2NKdGc0WEg1eExkM2FKTUkyRUdVWXVsRnVGeHo1dU5JaWZ1MWVXQXdwUnNjQlhxMTkxbmpJLUxCS1ltNktnLWNaYW5tZEp2cDdPQ0x2QXhk?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPTWI5S1I1TGRMUDZNcHBXeFR3QXJudzVGTEZka1VUalVFVGoySERFRUtUaGpsT2hvZlUtYy01eGpac0ZpRGRiM2dZbWFacHRrM2NKdGc0WEg1eExkM2FKTUkyRUdVWXVsRnVGeHo1dU5JaWZ1MWVXQXdwUnNjQlhxMTkxbmpJLUxCS1ltNktnLWNaYW5tZEp2cDdPQ0x2QXhk?oc=5\" target=\"_blank\">China's BYD to increase investment in Hungary, expand bus factory</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-03T04:21:00+00:00",
+      "source": "Morningstar",
+      "title": "Warren Buffett’s Influence on the Fund Industry Will Outlast Him - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcXRoNTdYNUJPWXBjWXNMLTFjMUprMG5XeGlUTm1nMklIbnFZMmJRWXN5V1J3eWRVZmhmcHFRbG43bTU5TVQ5ampwNlhyMWhJMlVWQ2NXUXI0bGQ0TllyZzRfVW5NNGxfUHdsOXZoV0lwRkNFVkE3NjByeEtsRVFXbFg3Tzl2dkw4NV8yWG9lTDBMMElO?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOcXRoNTdYNUJPWXBjWXNMLTFjMUprMG5XeGlUTm1nMklIbnFZMmJRWXN5V1J3eWRVZmhmcHFRbG43bTU5TVQ5ampwNlhyMWhJMlVWQ2NXUXI0bGQ0TllyZzRfVW5NNGxfUHdsOXZoV0lwRkNFVkE3NjByeEtsRVFXbFg3Tzl2dkw4NV8yWG9lTDBMMElO?oc=5\" target=\"_blank\">Warren Buffett’s Influence on the Fund Industry Will Outlast Him</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morningstar</font>",
+      "published": "2026-12-02T21:32:18+00:00",
       "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "Investing & Markets",
-      "source": "MarketWatch",
-      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-      "published": "2026-12-03T03:45:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "Reuters World",
-      "title": "Sheikh Hasina to not disclose date of return to Bangladesh, cites fears of sabotage - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXZsMExFRzBYd2otb3ZWT2ZtSk1qLVlrVVZWZmkwYTFFS0VpMkhFX2JNMmlwSnVwdktlT3RvMzEtWWNQNUdncU84cjZadjVLdGx1dzZkVjloTk5KWFNCQjhKSUdtbHo1WHhETzBMb1BMQUpfcGFHQ2hmMzB3WmtSTHR3eFItRUxBNUJBVGRNRG5NMlNRbHI5NWhvbV9lc0xlYUxQcUw2YmZSVjNkWmptekxMN1hJaU83VjF2eGVmcUxlSkE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXZsMExFRzBYd2otb3ZWT2ZtSk1qLVlrVVZWZmkwYTFFS0VpMkhFX2JNMmlwSnVwdktlT3RvMzEtWWNQNUdncU84cjZadjVLdGx1dzZkVjloTk5KWFNCQjhKSUdtbHo1WHhETzBMb1BMQUpfcGFHQ2hmMzB3WmtSTHR3eFItRUxBNUJBVGRNRG5NMlNRbHI5NWhvbV9lc0xlYUxQcUw2YmZSVjNkWmptekxMN1hJaU83VjF2eGVmcUxlSkE?oc=5\" target=\"_blank\">Sheikh Hasina to not disclose date of return to Bangladesh, cites fears of sabotage</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-03T03:44:00+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "Investing & Markets",
-      "source": "MarketWatch",
-      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-      "published": "2026-12-03T03:30:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "Reuters World",
-      "title": "Gold extends gains as markets brace for key US jobs report - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5\" target=\"_blank\">Gold extends gains as markets brace for key US jobs report</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-03T02:33:00+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "AI & Technology",
-      "source": "TechCrunch AI",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "published": "2026-12-03T02:10:36+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Investing & Markets",
-      "source": "MarketWatch",
-      "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-      "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-      "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
-      "published": "2026-12-03T01:06:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "AI & Technology",
-      "source": "Ars Technica",
-      "title": "Here's what we know about China's recent test of a space weapon",
-      "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
-      "summary": "The test unfolded several hundred miles above Earth in late October.",
-      "published": "2026-12-03T00:54:35+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "Defense News",
-      "title": "US Army to test robots for hauling supplies in the Arctic",
-      "link": "https://www.defensenews.com/industry/techwatch/2026/12/02/us-army-to-test-robots-for-hauling-supplies-in-the-arctic/",
-      "summary": "The experiments are slated to take place during the Northern Operational Resilience and Technology Hardening event at Camp Ripley, Minnesota.",
-      "published": "2026-12-03T00:07:45+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "AI & Technology",
-      "source": "Ars Technica",
-      "title": "Our 24 favorite Michael Caine performances",
-      "link": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
-      "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
-      "published": "2026-12-02T21:59:12+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Crypto",
-      "source": "The Block",
-      "title": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy",
-      "link": "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554",
-      "summary": "Ripple Chief Legal Officer Stuart Alderoty said he is not rushing in with an agenda post-Clarity Act post November midterm elections.",
-      "published": "2026-12-02T21:42:20+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "AI & Technology",
-      "source": "Ars Technica",
-      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
-      "link": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
-      "summary": "The EPA said all of its data also shows no evidence of lead deposition.",
-      "published": "2026-12-02T21:41:40+00:00",
-      "feed_type": "official_or_site_feed"
     },
     {
       "category": "Combat Operations & Modern Warfare",
@@ -394,87 +799,6 @@
       "link": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/",
       "summary": "<p><a href=\"https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"577\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2024/09/GettyImages-1335905020-e1726063101640-1024x577.jpg\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>In the meantime, the NSA and federal partners attempted to reassure the public that AI does not present an &#8220;immediate threat&#8221; to encryption currently in use.</p>",
       "published": "2026-12-02T21:30:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "The War Zone",
-      "title": "China’s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft",
-      "link": "https://www.twz.com/air/chinas-fh-97a-loyal-wingman-drone-reappears-as-a-real-aircraft",
-      "summary": "<p>The FH-97 concept first appeared back in 2021, and its development appears to have been a winding road, but it is now flying along with other Chinese CCAs.</p>\n<p>The post <a href=\"https://www.twz.com/air/chinas-fh-97a-loyal-wingman-drone-reappears-as-a-real-aircraft\">China’s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
-      "published": "2026-12-02T21:17:33+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "Breaking Defense",
-      "title": "Trading dragons for tanks: Skyral, once aspiring videogame firm, aids British Army virtual training",
-      "link": "https://breakingdefense.com/2026/12/trading-dragons-for-tanks-skyral-once-aspiring-videogame-firm-aids-british-army-virtual-training/",
-      "summary": "<p><a href=\"https://breakingdefense.com/2026/12/trading-dragons-for-tanks-skyral-once-aspiring-videogame-firm-aids-british-army-virtual-training/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"577\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/8525609-scaled-e1796243397671-1024x577.jpg\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>Skyral co-founder Naomi Hulme told Breaking Defense the company&#8217;s realistic simulations should be ready to go by spring.</p>",
-      "published": "2026-12-02T21:09:23+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Crypto",
-      "source": "The Block",
-      "title": "California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’",
-      "link": "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
-      "summary": "The lawsuit points back to two 2022 propositions that would have legalized sports betting in California, both of which were voted down.",
-      "published": "2026-12-02T20:58:16+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "AI & Technology",
-      "source": "TechCrunch AI",
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "published": "2026-12-02T20:46:53+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "AI & Technology",
-      "source": "Ars Technica",
-      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
-      "link": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
-      "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
-      "published": "2026-12-02T20:35:19+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Crypto",
-      "source": "The Block",
-      "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
-      "summary": "The NSA urged U.S. national security systems to speed up the move to post-quantum cryptography and CNSA 2.0, days after Anthropic's lattice research.",
-      "published": "2026-12-02T19:55:30+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "AI & Technology",
-      "source": "TechCrunch AI",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "published": "2026-12-02T19:29:16+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "AI & Technology",
-      "source": "Ars Technica",
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-      "published": "2026-12-02T19:21:36+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "The War Zone",
-      "title": "Pilots ‘Risk Drowning In Data’ When Controlling Future CCA Drones: USAF General",
-      "link": "https://www.twz.com/air/pilots-risk-drowning-in-data-when-controlling-future-cca-drones-usaf-general",
-      "summary": "<p>The vast amount of data CCAs will add to a pilot's mental plate is a problem that still needs to be solved.</p>\n<p>The post <a href=\"https://www.twz.com/air/pilots-risk-drowning-in-data-when-controlling-future-cca-drones-usaf-general\">Pilots &#8216;Risk Drowning In Data&#8217; When Controlling Future CCA Drones: USAF General</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
-      "published": "2026-12-02T19:00:56+00:00",
       "feed_type": "official_or_site_feed"
     },
     {
@@ -487,60 +811,6 @@
       "feed_type": "official_or_site_feed"
     },
     {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "Breaking Defense",
-      "title": "Israeli defense giants announce partnerships with Morocco’s Al Nasr Industries",
-      "link": "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries/",
-      "summary": "<p><a href=\"https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"565\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/IAI_Marrakech-e1796230673488-1024x565.png\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>The announcements come as Morocco and Israel have become increasingly close partners in the wake of Morocco joining the Abraham Accords in 2020.</p>",
-      "published": "2026-12-02T18:14:49+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "The War Zone",
-      "title": "Lockheed Martin’s Networked Simulators Designed To Rehearse Complex Missions",
-      "link": "https://www.twz.com/sponsored-content/lockheed-martins-networked-simulators-designed-to-rehearse-complex-missions",
-      "summary": "<p>Branded Content: The ACES experimentation and simulator system takes feeds from simulators and digitally models battleplans.</p>\n<p>The post <a href=\"https://www.twz.com/sponsored-content/lockheed-martins-networked-simulators-designed-to-rehearse-complex-missions\">Lockheed Martin&#8217;s Networked Simulators Designed To Rehearse Complex Missions</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
-      "published": "2026-12-02T17:57:48+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "The War Zone",
-      "title": "Israel’s Arrow 4 Next-Generation Missile Defense Interceptor Has Been Tested",
-      "link": "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested",
-      "summary": "<p>A far more advanced terminal intercept capability will come with Arrow 4, replacing Arrow 2, which has served for nearly three decades. </p>\n<p>The post <a href=\"https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested\">Israel’s Arrow 4 Next-Generation Missile Defense Interceptor Has Been Tested</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
-      "published": "2026-12-02T17:53:01+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "Breaking Defense",
-      "title": "China could ‘launch something major’ after Taiwan’s 2028 elections, Taiwanese official warns",
-      "link": "https://breakingdefense.com/2026/12/china-could-launch-something-major-after-taiwans-2028-elections-taiwanese-official-warns/",
-      "summary": "<p><a href=\"https://breakingdefense.com/2026/12/china-could-launch-something-major-after-taiwans-2028-elections-taiwanese-official-warns/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"577\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261201_taiwan_spec_ops_GettyImages-2298929826-e1796158203739.jpg\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>The 2028 threat &#8220;might get delayed,&#8221; Taiwanese Deputy Minister for Foreign Affairs Chen Ming-chi told Breaking Defense, &#8220;but still &#8230; the danger is there.&#8221;</p>",
-      "published": "2026-12-02T17:14:02+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "AI & Technology",
-      "source": "Ars Technica",
-      "title": "How new materials can beat copper for internal chip wiring",
-      "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-      "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
-      "published": "2026-12-02T17:05:18+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "AI & Technology",
-      "source": "TechCrunch AI",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "published": "2026-12-02T17:02:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
       "category": "AI & Technology",
       "source": "MIT Technology Review",
       "title": "How renewables can work together for cheaper power",
@@ -550,76 +820,13 @@
       "feed_type": "official_or_site_feed"
     },
     {
-      "category": "AI & Technology",
-      "source": "TechCrunch AI",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "published": "2026-12-02T16:55:23+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "AI & Technology",
-      "source": "Ars Technica",
-      "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
-      "link": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
-      "summary": "State spent years digging through Amazon's trash to prevent pollution.",
-      "published": "2026-12-02T16:32:33+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "Defense News",
-      "title": "Veterans call for protecting public lands amid data center push",
-      "link": "https://www.defensenews.com/veterans/2026/12/02/veterans-call-for-protecting-public-lands-amid-data-center-push/",
-      "summary": "Veterans for Public Lands, or VFPL, is a nonpartisan organization founded by former service members to protect federal lands like national parks.",
-      "published": "2026-12-02T16:14:28+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "AI & Technology",
-      "source": "TechCrunch AI",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-      "published": "2026-12-02T16:00:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "Breaking Defense",
-      "title": "Another Pete Hegseth impeachment attempt seems likely under Democrats",
-      "link": "https://breakingdefense.com/2026/12/another-pete-hegseth-impeachment-attempt-seems-likely-under-democrats/",
-      "summary": "<p><a href=\"https://breakingdefense.com/2026/12/another-pete-hegseth-impeachment-attempt-seems-likely-under-democrats/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"576\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/AUSA2026day3-pb-1024x576.png\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>Hakeem Jeffries, the expected Speaker of the House, says Hegseth should be impeached. </p>",
-      "published": "2026-12-02T15:25:04+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "AI & Technology",
-      "source": "TechCrunch AI",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-      "published": "2026-12-02T14:35:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "Breaking Defense",
-      "title": "Turkey’s Aselsan, Chilean shipbuilder unveil the first jointly developed unmanned surface vessel",
-      "link": "https://breakingdefense.com/2026/12/turkeys-aselsan-chilean-shipbuilder-unveil-the-first-jointly-developed-unmanned-surface-vessel/",
-      "summary": "<p><a href=\"https://breakingdefense.com/2026/12/turkeys-aselsan-chilean-shipbuilder-unveil-the-first-jointly-developed-unmanned-surface-vessel/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"577\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/ASELSAN_ASMAR_Exponaval_Signing_Ceremony_3-scaled-e1796219885260-1024x577.jpg\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>A new &#8220;strategic teaming agreement,&#8221; inked at EXPONAVAL 2026 in Chile, expands Aselsan&#8217;s footprint in Latin America.</p>",
-      "published": "2026-12-02T14:06:31+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "AI & Technology",
-      "source": "TechCrunch AI",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-      "published": "2026-12-02T14:00:00+00:00",
-      "feed_type": "official_or_site_feed"
+      "category": "World News & Politics",
+      "source": "CFR Global Conflict Tracker",
+      "title": "Latest News – Conflict With Iran | Global Conflict Tracker - Council on Foreign Relations",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDFrX1lkd2htZmZVejVSZWJSOW5aVjVsNVdKYi01bEZyNXgwcnFza25XQ01uN0kyX0FIVHo3OVRHQ0JJSzVJNi1LVFdJejZmbHMtd1Q5Vk5JSHRZWnR1WFcyRVBYNVE0M2l6MjdrcnV6YXU0REFKTHdOQmNhOW5MeXU1QTduM1BkR2hJbFdieEl5X3d6akdBMVlYWVhHU2puaFpucVJwOExsbnFSakMwenowdjU?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDFrX1lkd2htZmZVejVSZWJSOW5aVjVsNVdKYi01bEZyNXgwcnFza25XQ01uN0kyX0FIVHo3OVRHQ0JJSzVJNi1LVFdJejZmbHMtd1Q5Vk5JSHRZWnR1WFcyRVBYNVE0M2l6MjdrcnV6YXU0REFKTHdOQmNhOW5MeXU1QTduM1BkR2hJbFdieEl5X3d6akdBMVlYWVhHU2puaFpucVJwOExsbnFSakMwenowdjU?oc=5\" target=\"_blank\">Latest News – Conflict With Iran | Global Conflict Tracker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Council on Foreign Relations</font>",
+      "published": "2026-12-02T13:16:00+00:00",
+      "feed_type": "google_news_fallback"
     },
     {
       "category": "AI & Technology",
@@ -628,15 +835,6 @@
       "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that&#8230;",
       "published": "2026-12-02T13:10:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "Defense News",
-      "title": "How drones and hypersonic missiles are shaping naval radar design",
-      "link": "https://www.defensenews.com/global/europe/2026/12/02/how-drones-and-hypersonic-missiles-are-shaping-naval-radar-design/",
-      "summary": "“We can’t afford to lose track of the target for more than five seconds, because after five seconds, even a single second, we don’t know if we’ll be able to find it again,” Marceau said.",
-      "published": "2026-12-02T11:10:14+00:00",
       "feed_type": "official_or_site_feed"
     },
     {
@@ -658,21 +856,21 @@
       "feed_type": "official_or_site_feed"
     },
     {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "Breaking Defense",
-      "title": "What will missile defense look like in 2046?",
-      "link": "https://breakingdefense.com/2026/12/what-will-missile-defense-look-like-in-2046/",
-      "summary": "<p><a href=\"https://breakingdefense.com/2026/12/what-will-missile-defense-look-like-in-2046/\"><img alt=\"\" class=\"attachment-large size-large wp-post-image\" height=\"576\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/2026/11/oCRU.00_01_15_04.Still001-1024x576.jpg\" style=\"height: auto!important;\" width=\"1024\" /></a></p><p>The Breaking Defense roundtable ends with a simple but extremely difficult question to answer.</p>",
-      "published": "2026-12-02T09:18:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
       "category": "Weekly Deep Dive",
       "source": "War on the Rocks",
       "title": "How to Phase Out Chinese Information Technology Infrastructure Without Stalling American AI",
       "link": "https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai/",
       "summary": "<p>In August, Reuters revealed that the Federal Communications Commission was preparing restrictions on new Chinese optical transceivers. Subsequent reporting in November alleged that Microsoft and other tech companies were pressuring the administration to drop the proposal, warning that U.S. suppliers could not easily replace Chinese production. While these optical transceivers are essential to America&#8217;s AI data centers, and presently installed in large numbers, the administration clearly believes they pose a vulnerability that the United States cannot afford to ignore.Despite their small size, optical transceivers have attracted a great deal of controversy and handwringing by U.S. officials: They are pluggable modules</p>\n<p>The post <a href=\"https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai/\">How to Phase Out Chinese Information Technology Infrastructure Without Stalling American AI</a> appeared first on <a href=\"https://warontherocks.com\">War on the Rocks</a>.</p>",
       "published": "2026-12-02T09:00:24+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Weekly Deep Dive",
+      "source": "Foreign Affairs",
+      "title": "After American Primacy",
+      "link": "https://www.foreignaffairs.com/united-states/after-american-primacy",
+      "summary": "For a decade, Democrats have struggled to forge a coherent foreign policy. Instead, the unifying force for the party’s foreign policy apparatus has been opposition to President Donald Trump. As American power was marshaled to serve the personal interests of an authoritarian president, hawkish neoconservatives, technocratic stewards of national security, and progressive forces assembled under an anti-Trump tent.This coalition supported Joe Biden when he assumed the presidency. Throughout the Biden years, the foundations of the United States’ conventional role in the world—its national security bureaucracy, its alliances, and its rhetorical commitment to a rules-based order—were temporarily fortified, most notably to support NATO expansion and Ukraine’s defense. Meanwhile, the administration’s commitment to industrial policy responded to diminishing public confidence in American-led globalization, prioritizing sectors such as clean energy and advanced semiconductors for protection and investment.",
+      "published": "2026-12-02T09:00:00+00:00",
       "feed_type": "official_or_site_feed"
     },
     {
@@ -690,15 +888,6 @@
       "title": "Europe’s Path to Peace With Russia",
       "link": "https://www.foreignaffairs.com/ukraine/europes-path-peace-russia-shapiro",
       "summary": "A new security architecture for after the Ukraine war.",
-      "published": "2026-12-02T09:00:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Weekly Deep Dive",
-      "source": "Foreign Affairs",
-      "title": "After American Primacy",
-      "link": "https://www.foreignaffairs.com/united-states/after-american-primacy",
-      "summary": "For a decade, Democrats have struggled to forge a coherent foreign policy. Instead, the unifying force for the party’s foreign policy apparatus has been opposition to President Donald Trump. As American power was marshaled to serve the personal interests of an authoritarian president, hawkish neoconservatives, technocratic stewards of national security, and progressive forces assembled under an anti-Trump tent.This coalition supported Joe Biden when he assumed the presidency. Throughout the Biden years, the foundations of the United States’ conventional role in the world—its national security bureaucracy, its alliances, and its rhetorical commitment to a rules-based order—were temporarily fortified, most notably to support NATO expansion and Ukraine’s defense. Meanwhile, the administration’s commitment to industrial policy responded to diminishing public confidence in American-led globalization, prioritizing sectors such as clean energy and advanced semiconductors for protection and investment.",
       "published": "2026-12-02T09:00:00+00:00",
       "feed_type": "official_or_site_feed"
     },
@@ -739,22 +928,13 @@
       "feed_type": "google_news_fallback"
     },
     {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "The War Zone",
-      "title": "Pentagon “Aware” Of Chinese Space-Based Weapon Test",
-      "link": "https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test",
-      "summary": "<p>China's demonstration of an on-orbit weapon is yet another reminder of how space has transformed into its own warfighting domain.</p>\n<p>The post <a href=\"https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test\">Pentagon &#8220;Aware&#8221; Of Chinese Space-Based Weapon Test</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
-      "published": "2026-12-02T00:59:37+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "The War Zone",
-      "title": "Hangars On Highly Strategic Red Sea Island Airfield Obliterated",
-      "link": "https://www.twz.com/news-features/hangars-on-key-bab-al-mandeb-strait-island-airfield-obliterated",
-      "summary": "<p>The airstrip on an island that sits right in the middle of the Bab al-Mandeb strait has long been a focus of speculation. </p>\n<p>The post <a href=\"https://www.twz.com/news-features/hangars-on-key-bab-al-mandeb-strait-island-airfield-obliterated\">Hangars On Highly Strategic Red Sea Island Airfield Obliterated</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
-      "published": "2026-12-02T00:36:10+00:00",
-      "feed_type": "official_or_site_feed"
+      "category": "Investing & Markets",
+      "source": "Morning Brew",
+      "title": "Aqua Splash is Pantone’s 2027 Color of the Year - Morning Brew",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRjBoNlNzWHh2NVJtblNvVDUwRGRJR01hcnEzUXNGbllacUNCQWRwOTJQLXlrMTU2dGFQTnk4NUtxRUFaS09HRV91ajhDYXZzMWJLQ052TWZsYTdSUDFfLWxoeDUzdW9aVDNpY1BKdGhnNlN6WEhIYmtBUG1MQUFVeEN2bWFvdW41U0E?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPRjBoNlNzWHh2NVJtblNvVDUwRGRJR01hcnEzUXNGbllacUNCQWRwOTJQLXlrMTU2dGFQTnk4NUtxRUFaS09HRV91ajhDYXZzMWJLQ052TWZsYTdSUDFfLWxoeDUzdW9aVDNpY1BKdGhnNlN6WEhIYmtBUG1MQUFVeEN2bWFvdW41U0E?oc=5\" target=\"_blank\">Aqua Splash is Pantone’s 2027 Color of the Year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morning Brew</font>",
+      "published": "2026-12-02T05:05:00+00:00",
+      "feed_type": "google_news_fallback"
     },
     {
       "category": "Investing & Markets",
@@ -762,17 +942,8 @@
       "title": "Joe Mansueto: How Warren Buffett Inspired Me to Start Morningstar - Morningstar",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2lsS0s4ZXJkd3pwNWdVVU1fUk1sRkxFNHkxdjBMN01zVHhKaWw0Vm5CWUhweGRXc2psdXU0YUpJVW5tSEYzOFY2SkRPUkhsRl93MlRCdnFWZXd4UHJIOXcycWFwdUROdEs5X05LVnY4SG5jX3ZnbW1FOFpjTFB2UVEwZ1dmWDUzNC1v?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ2lsS0s4ZXJkd3pwNWdVVU1fUk1sRkxFNHkxdjBMN01zVHhKaWw0Vm5CWUhweGRXc2psdXU0YUpJVW5tSEYzOFY2SkRPUkhsRl93MlRCdnFWZXd4UHJIOXcycWFwdUROdEs5X05LVnY4SG5jX3ZnbW1FOFpjTFB2UVEwZ1dmWDUzNC1v?oc=5\" target=\"_blank\">Joe Mansueto: How Warren Buffett Inspired Me to Start Morningstar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morningstar</font>",
-      "published": "2026-12-02T00:29:07+00:00",
+      "published": "2026-12-02T00:24:54+00:00",
       "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "The War Zone",
-      "title": "Chinese YJ-21E/S Air-Launched Ballistic Missile That Can Be Carried By A Fighter Emerges",
-      "link": "https://www.twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges",
-      "summary": "<p>The YJ-21E/S reflects global trends in the development of ALBMs, which are ideal for striking highly defended, hardened and time-sensitive targets. </p>\n<p>The post <a href=\"https://www.twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges\">Chinese YJ-21E/S Air-Launched Ballistic Missile That Can Be Carried By A Fighter Emerges</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
-      "published": "2026-12-01T22:40:37+00:00",
-      "feed_type": "official_or_site_feed"
     },
     {
       "category": "Investing & Markets",
@@ -784,40 +955,13 @@
       "feed_type": "google_news_fallback"
     },
     {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "Defense News",
-      "title": "New NATO Arctic force launches inaugural drills with Finnish troops",
-      "link": "https://www.defensenews.com/video/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops/",
-      "summary": "A new NATO force designed to move quickly from Sweden to defend Finland along its long border with Russia moved out recently for drills in Lapland to test cooperative abilities.",
-      "published": "2026-12-01T22:02:13+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "Defense News",
-      "title": "US forces respond to unauthorized drone activity at RAF Lakenheath",
-      "link": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
-      "summary": "U.S. Air Force Security Forces personnel responded to unathorized drone activity last month over RAF Lakenheath.",
-      "published": "2026-12-01T20:10:07+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "Defense News",
-      "title": "Turkey sells East Libya patrol vessels, raising ruler Haftar’s profile",
-      "link": "https://www.defensenews.com/global/mideast-africa/2026/12/01/turkey-sells-east-libya-two-patrol-vessels-raising-ruler-haftars-profile/",
-      "summary": "Turkey has strengthened its ties with East Libyan warlord Gen. Khalifa Haftar thanks to the delivery of two naval patrol vessels built by Turkish yard Dearsan.",
-      "published": "2026-12-01T19:36:32+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Combat Operations & Modern Warfare",
-      "source": "The War Zone",
-      "title": "Boeing’s MQ-28 Ghost Bat Drops Its First Air-To-Ground Weapon",
-      "link": "https://www.twz.com/air/boeings-mq-28-ghost-bat-drops-its-first-air-to-ground-weapon",
-      "summary": "<p>The Collaborative Combat Aircraft released a Small Diameter Bomb against a ground target, adding a new strike capability as Boeing pushes the Ghost Bat toward operational service.</p>\n<p>The post <a href=\"https://www.twz.com/air/boeings-mq-28-ghost-bat-drops-its-first-air-to-ground-weapon\">Boeing’s MQ-28 Ghost Bat Drops Its First Air-To-Ground Weapon</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
-      "published": "2026-12-01T18:29:25+00:00",
-      "feed_type": "official_or_site_feed"
+      "category": "World News & Politics",
+      "source": "CFR Global Conflict Tracker",
+      "title": "Latest News – Civil War in Myanmar | Global Conflict Tracker - Council on Foreign Relations",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRDdjTzJGbmZkQ3FKdDg3YzlZQW50R0Rad3lxUzFvaXAyQk5xLTMxWld5Vkk3eVZSdzVSbDQzb0NHQlZfNWxDcmNTaDFZZFlodi1uS2R6V1JQbkdoLUZCWFRSTHhEWXpQbWxkNVB5UUVsVlA2dXhCNGtweHhZNzJIeFpLeFBoN1dCLUIxZksxV241WW0zS2c?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNRDdjTzJGbmZkQ3FKdDg3YzlZQW50R0Rad3lxUzFvaXAyQk5xLTMxWld5Vkk3eVZSdzVSbDQzb0NHQlZfNWxDcmNTaDFZZFlodi1uS2R6V1JQbkdoLUZCWFRSTHhEWXpQbWxkNVB5UUVsVlA2dXhCNGtweHhZNzJIeFpLeFBoN1dCLUIxZksxV241WW0zS2c?oc=5\" target=\"_blank\">Latest News – Civil War in Myanmar | Global Conflict Tracker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Council on Foreign Relations</font>",
+      "published": "2026-12-01T18:01:15+00:00",
+      "feed_type": "google_news_fallback"
     },
     {
       "category": "Music Production & DJ Industry",
@@ -847,39 +991,12 @@
       "feed_type": "official_or_site_feed"
     },
     {
-      "category": "AI & Technology",
-      "source": "MIT Technology Review",
-      "title": "Securing the enterprise with AI detection and response",
-      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
-      "published": "2026-12-01T13:00:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
       "category": "Music Production & DJ Industry",
       "source": "EDM.com News",
       "title": "Local Dancefloors Remain One of the Most Powerful Places to Find Lasting Connections, New Research Finds",
       "link": "https://edm.com/industry/local-dancefloors-most-powerful-places-find-lasting-connections-research/",
       "summary": "<p>Dating apps may have changed how people meet, but a new study from AlphaTheta suggests that some of life's most enduring relationships still begin in a dark room with a DJ behind the decks.</p>\n<p>The post <a href=\"https://edm.com/industry/local-dancefloors-most-powerful-places-find-lasting-connections-research/\">Local Dancefloors Remain One of the Most Powerful Places to Find Lasting Connections, New Research Finds</a> appeared first on <a href=\"https://edm.com\">EDM</a>.</p>",
       "published": "2026-12-01T12:36:30+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "AI & Technology",
-      "source": "MIT Technology Review",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As&#8230;",
-      "published": "2026-12-01T12:00:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "AI & Technology",
-      "source": "MIT Technology Review",
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who&#8230;",
-      "published": "2026-12-01T10:25:16+00:00",
       "feed_type": "official_or_site_feed"
     },
     {
@@ -894,15 +1011,6 @@
     {
       "category": "Weekly Deep Dive",
       "source": "Foreign Affairs",
-      "title": "The Spheres-of-Influence Delusion",
-      "link": "https://www.foreignaffairs.com/united-states/spheres-influence-delusion",
-      "summary": "Today's strongmen can't negotiate peace.",
-      "published": "2026-12-01T09:00:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Weekly Deep Dive",
-      "source": "Foreign Affairs",
       "title": "How AI Innovation Becomes Geopolitical Power",
       "link": "https://www.foreignaffairs.com/united-states/how-ai-innovation-becomes-geopolitical-power",
       "summary": "America’s struggle to convert tech breakthroughs into a real lead.",
@@ -910,13 +1018,13 @@
       "feed_type": "official_or_site_feed"
     },
     {
-      "category": "Investing & Markets",
-      "source": "Morning Brew",
-      "title": "Jensen Huang heads to Congress for questioning - Morning Brew",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSk04UzZFeC1HMFZGd0pBT0RnZW5pbmxsY2hucWVSMUpEV2dxak9OWG5mZ3pfdHdxMFJJdl91azRTdEZPQkRtakN0MHFBOWVTZndRdmdqZ0Q0cVQyeEdXRHpaMjBSaE94NmFhOWNqUkdteU9wWnM1OHdYSDJha2hJVUlDcmlWeWpVYmc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOSk04UzZFeC1HMFZGd0pBT0RnZW5pbmxsY2hucWVSMUpEV2dxak9OWG5mZ3pfdHdxMFJJdl91azRTdEZPQkRtakN0MHFBOWVTZndRdmdqZ0Q0cVQyeEdXRHpaMjBSaE94NmFhOWNqUkdteU9wWnM1OHdYSDJha2hJVUlDcmlWeWpVYmc?oc=5\" target=\"_blank\">Jensen Huang heads to Congress for questioning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morning Brew</font>",
-      "published": "2026-12-01T06:01:00+00:00",
-      "feed_type": "google_news_fallback"
+      "category": "Weekly Deep Dive",
+      "source": "Foreign Affairs",
+      "title": "The Spheres-of-Influence Delusion",
+      "link": "https://www.foreignaffairs.com/united-states/spheres-influence-delusion",
+      "summary": "Today's strongmen can't negotiate peace.",
+      "published": "2026-12-01T09:00:00+00:00",
+      "feed_type": "official_or_site_feed"
     },
     {
       "category": "Investing & Markets",
@@ -1001,29 +1109,11 @@
     },
     {
       "category": "Music Production & DJ Industry",
-      "source": "EDM.com News",
-      "title": "“Kavinsky Is Immortal”: Late Artist’s Family Breaks Silence Months After Tragic Death",
-      "link": "https://edm.com/news/kavinsky-family-breaks-silence-months-after-tragic-death/",
-      "summary": "<p>Four months after losing the pioneering electronic music producer, his family has addressed fans for the first time, promising to carry forward the world he created.</p>\n<p>The post <a href=\"https://edm.com/news/kavinsky-family-breaks-silence-months-after-tragic-death/\">&#8220;Kavinsky Is Immortal&#8221;: Late Artist&#8217;s Family Breaks Silence Months After Tragic Death</a> appeared first on <a href=\"https://edm.com\">EDM</a>.</p>",
-      "published": "2026-11-30T14:43:20+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Music Production & DJ Industry",
       "source": "MusicTech",
       "title": "Cyber Monday: The best deals we’ve found at Sweetwater for producers and DJs (so far)",
       "link": "https://musictech.com/guides/buyers-guide/black-friday-cyber-monday-sweetwater-deals/",
       "summary": "<p><img alt=\"Black Friday music producer gifts\" class=\"attachment-full size-full wp-post-image\" height=\"1500\" src=\"https://musictech.com/wp-content/uploads/2024/11/gift-guide-hero@2000x1500.jpg\" width=\"2000\" /></p>\n<p>Sweetwater is slashing prices across 5,000 products for Black Friday and Cyber Weekend, including on Ableton Move, Moog Muse, and more.</p>\n<p>The post <a href=\"https://musictech.com/guides/buyers-guide/black-friday-cyber-monday-sweetwater-deals/\">Cyber Monday: The best deals we&#8217;ve found at Sweetwater for producers and DJs (so far)</a> appeared first on <a href=\"https://musictech.com\">MusicTech</a>.</p>",
       "published": "2026-11-30T14:20:36+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Music Production & DJ Industry",
-      "source": "MusicTech",
-      "title": "Cyber Monday 2026: Last-minute deals for music producers, engineers, DJs and beatmakers",
-      "link": "https://musictech.com/news/gear/cyber-monday-deals-music-producers-dj-beatmaker/",
-      "summary": "<p><img alt=\"\" class=\"attachment-full size-full wp-post-image\" height=\"1500\" src=\"https://musictech.com/wp-content/uploads/2023/11/matrix-pad-cyber-monday-simon-vinall@2000x1500.jpg\" width=\"2000\" /></p>\n<p>Synths, headphones, virtual instruments – you’ll find all the best deals right here.</p>\n<p>The post <a href=\"https://musictech.com/news/gear/cyber-monday-deals-music-producers-dj-beatmaker/\">Cyber Monday 2026: Last-minute deals for music producers, engineers, DJs and beatmakers</a> appeared first on <a href=\"https://musictech.com\">MusicTech</a>.</p>",
-      "published": "2026-11-30T09:18:48+00:00",
       "feed_type": "official_or_site_feed"
     },
     {
@@ -1045,15 +1135,6 @@
       "feed_type": "official_or_site_feed"
     },
     {
-      "category": "Weekly Deep Dive",
-      "source": "War on the Rocks",
-      "title": "Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring",
-      "link": "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/",
-      "summary": "<p>On Oct. 28, the White House announced the long-awaited results of last year&#8217;s Section 232 investigation into robotics and industrial machinery. Finding that the United States relies on imports for most of its robots and machine tools, the investigation determined that reliance &#8220;poses risks to the United States industrial base and threatens&#8230; long-term competitiveness&#8230; in a sector that is increasingly vital to national security.&#8221; President Donald Trump ordered new trade negotiations to &#8220;adjust robotics imports&#8221; to the United States.If these new negotiations proceed, the Trump administration should focus on building greater industrial cooperation on robotics with allies and partners through</p>\n<p>The post <a href=\"https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/\">Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring</a> appeared first on <a href=\"https://warontherocks.com\">War on the Rocks</a>.</p>",
-      "published": "2026-11-30T08:00:53+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
       "category": "Investing & Markets",
       "source": "Morning Brew",
       "title": "What’s on the menu for 2027? - Morning Brew",
@@ -1061,51 +1142,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE41d3psTmc4dkJsbHlLcmx0dGpUN3hHYXI5NDRCVm9mcVoyWlkxOFBnRWhkNDI4VWVFY2R0RnMxU2RmbnR3NHh4eXNVSGFRXzAyaEl3aVIyTkFjRHRwWDRlTVBYaUM2VG84UVc3ZmUwNA?oc=5\" target=\"_blank\">What’s on the menu for 2027?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morning Brew</font>",
       "published": "2026-11-29T05:01:00+00:00",
       "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "Investing & Markets",
-      "source": "Morning Brew",
-      "title": "How AI has upended recipe blogging - Morning Brew",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wckJhZkZVQnk4cGtHNGZGYi0zMmg0V1NrRVFGd1N6cGdYRlRQd0Vod21CRW16QXpaaDRXMUZwOUhzRjBnNzZEbTdiU3pGa0s1VlpLYWppRkMyeUFsbzBsSlpWLW1NeVFBTDBXR1ZDTE9wckZwYkJab0R3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9wckJhZkZVQnk4cGtHNGZGYi0zMmg0V1NrRVFGd1N6cGdYRlRQd0Vod21CRW16QXpaaDRXMUZwOUhzRjBnNzZEbTdiU3pGa0s1VlpLYWppRkMyeUFsbzBsSlpWLW1NeVFBTDBXR1ZDTE9wckZwYkJab0R3?oc=5\" target=\"_blank\">How AI has upended recipe blogging</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morning Brew</font>",
-      "published": "2026-11-29T05:01:00+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "Music Production & DJ Industry",
-      "source": "EDM.com News",
-      "title": "EDM.com On-Deck Circle: Tiësto, Afrojack, Subtronics & More",
-      "link": "https://edm.com/music-releases/on-deck-circle-tiesto-afrojack-subtronics-more/",
-      "summary": "<p>Dropping weekly on Fridays, ‘On-Deck Circle’ is EDM.com’s weekly roundup of 9 brand-new tracks from the scene’s biggest DJs and producers.</p>\n<p>The post <a href=\"https://edm.com/music-releases/on-deck-circle-tiesto-afrojack-subtronics-more/\">EDM.com On-Deck Circle: Tiësto, Afrojack, Subtronics &amp; More</a> appeared first on <a href=\"https://edm.com\">EDM</a>.</p>",
-      "published": "2026-11-29T01:50:43+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Music Production & DJ Industry",
-      "source": "EDM.com News",
-      "title": "EDM.com Fresh Picks: dêtre, Silcrow, sumthin sumthin & More",
-      "link": "https://edm.com/music-releases/edm-com-fresh-picks-detre-silcrow-sumthin-sumthin-more/",
-      "summary": "<p>Every Friday, EDM.com’s ‘Fresh Picks’ series showcases bold new electronic music from the scene’s most promising DJs and producers.</p>\n<p>The post <a href=\"https://edm.com/music-releases/edm-com-fresh-picks-detre-silcrow-sumthin-sumthin-more/\">EDM.com Fresh Picks: dêtre, Silcrow, sumthin sumthin &amp; More</a> appeared first on <a href=\"https://edm.com\">EDM</a>.</p>",
-      "published": "2026-11-29T01:50:38+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Music Production & DJ Industry",
-      "source": "EDM.com News",
-      "title": "EXIT206 Turns Exotic Car Warehouse Into Seattle Rave Venue With Alison Wonderland, SIDEPIECE and More",
-      "link": "https://edm.com/events/seattle-exit206-exotic-car-warehouse-electronic-music-shows/",
-      "summary": "<p>The Emerald City's nightlife scene is shifting into a higher gear with EXIT206, pairing a warehouse full of rare cars with a VOID Acoustics sound system.</p>\n<p>The post <a href=\"https://edm.com/events/seattle-exit206-exotic-car-warehouse-electronic-music-shows/\">EXIT206 Turns Exotic Car Warehouse Into Seattle Rave Venue With Alison Wonderland, SIDEPIECE and More</a> appeared first on <a href=\"https://edm.com\">EDM</a>.</p>",
-      "published": "2026-11-29T00:57:34+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Music Production & DJ Industry",
-      "source": "MusicTech",
-      "title": "Get 30% off the Soundcraft 24-channel desk from the studio behind the Sisters of Mercy and Shed Seven albums",
-      "link": "https://musictech.com/news/gear/get-30-off-a-soundcraft-24-channel-desk-from-the-studio-behind-the-sisters-of-mercy-and-shed-seven-albums/",
-      "summary": "<p><img alt=\"Soundcraft 24 mixing desk\" class=\"attachment-full size-full wp-post-image\" height=\"1500\" src=\"https://musictech.com/wp-content/uploads/2026/11/Soundcraft-mixing-desk-deal@2000x1500.jpg\" width=\"2000\" /></p>\n<p>A black, 1980s Soundcraft analogue console from the late Bruce Haden’s RIC RAC Studios is on Reverb for £1679.30, down from £2,399.</p>\n<p>The post <a href=\"https://musictech.com/news/gear/get-30-off-a-soundcraft-24-channel-desk-from-the-studio-behind-the-sisters-of-mercy-and-shed-seven-albums/\">Get 30% off the Soundcraft 24-channel desk from the studio behind the Sisters of Mercy and Shed Seven albums</a> appeared first on <a href=\"https://musictech.com\">MusicTech</a>.</p>",
-      "published": "2026-11-28T15:02:40+00:00",
-      "feed_type": "official_or_site_feed"
     },
     {
       "category": "Music Production & DJ Industry",
@@ -1160,6 +1196,15 @@
       "summary": "<p>AlphaTheta’s second SonicLink headphone goes on-ear and adds tap-to-pair with the DJM-V5. Everyone else needs a separate $159 transmitter.</p>\n<p>The post <a href=\"https://djtechtools.com/2026/10/15/alphatheta-hdj-f9-soniclink-wireless-dj-headphones-349/\">AlphaTheta HDJ-F9: SonicLink Wireless DJ Headphones, $349</a> appeared first on <a href=\"https://djtechtools.com\">DJ TechTools</a>.</p>",
       "published": "2026-10-16T01:41:40+00:00",
       "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "CFR Global Conflict Tracker",
+      "title": "Who Will Be the Next UN Secretary-General? - Council on Foreign Relations",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CRHhlS1UtTDktOU50N2QyQU5oMjdyOEM5X0QxTUkwQ1VGVGwtTi1RWHFuaGluWkdnd2M4UnVxQzlEbEw4Mk5wM3VqV2oySnZTcEtHWTl1VlIzQnpIMG90X0liVVdMS3JpanBtV0xjQzJXdXZjWUpjX19B?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1CRHhlS1UtTDktOU50N2QyQU5oMjdyOEM5X0QxTUkwQ1VGVGwtTi1RWHFuaGluWkdnd2M4UnVxQzlEbEw4Mk5wM3VqV2oySnZTcEtHWTl1VlIzQnpIMG90X0liVVdMS3JpanBtV0xjQzJXdXZjWUpjX19B?oc=5\" target=\"_blank\">Who Will Be the Next UN Secretary-General?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Council on Foreign Relations</font>",
+      "published": "2026-09-21T20:41:22+00:00",
+      "feed_type": "google_news_fallback"
     },
     {
       "category": "Music Production & DJ Industry",
@@ -1290,28 +1335,10 @@
     {
       "category": "World News & Politics",
       "source": "CFR Global Conflict Tracker",
-      "title": "Israeli-Palestinian Conflict | Global Conflict Tracker - Council on Foreign Relations",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVFdPTFB4dnRFVzNyN0FVWjNDbXc3VDFZMUUyU0JIejh5VEF3RFlYVXZXLVV0RkhIT2kxQ0hfbHVpNW5TcEk5SkNFZ2RFMkh4RGRPSU9zeHlfSldmSkU2MXVGbklfTkJ1eHVFQURfRVQ4dUJHOTlocjUwMW5tNTRFSjVjQm1DNGRB?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVFdPTFB4dnRFVzNyN0FVWjNDbXc3VDFZMUUyU0JIejh5VEF3RFlYVXZXLVV0RkhIT2kxQ0hfbHVpNW5TcEk5SkNFZ2RFMkh4RGRPSU9zeHlfSldmSkU2MXVGbklfTkJ1eHVFQURfRVQ4dUJHOTlocjUwMW5tNTRFSjVjQm1DNGRB?oc=5\" target=\"_blank\">Israeli-Palestinian Conflict | Global Conflict Tracker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Council on Foreign Relations</font>",
-      "published": "2020-05-30T01:24:59+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "CFR Global Conflict Tracker",
       "title": "Conflict Between India and Pakistan | Global Conflict Tracker - Council on Foreign Relations",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZXVPRUIycnNRWlpITE5QY21CQkZDaTNLdjhvS3RvdHhtNVNab0lQNDl6VGhJTTYyMWhwS3dGMFVRSzVGVEdrbTRYQXFCV0c1R29UM2NVcXdGVTZwT1BvNnRXalJVUmpQMWlnRnp3ZzA1VXVMNXcwUVp6LUQ0TFpYTkRsakh0M2hBamxVdjJScWxHQQ?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPZXVPRUIycnNRWlpITE5QY21CQkZDaTNLdjhvS3RvdHhtNVNab0lQNDl6VGhJTTYyMWhwS3dGMFVRSzVGVEdrbTRYQXFCV0c1R29UM2NVcXdGVTZwT1BvNnRXalJVUmpQMWlnRnp3ZzA1VXVMNXcwUVp6LUQ0TFpYTkRsakh0M2hBamxVdjJScWxHQQ?oc=5\" target=\"_blank\">Conflict Between India and Pakistan | Global Conflict Tracker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Council on Foreign Relations</font>",
       "published": "2020-05-29T15:53:02+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "CFR Global Conflict Tracker",
-      "title": "Territorial Disputes in the South China Sea | Global Conflict Tracker - Council on Foreign Relations",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYzNmYWQyLUhuc243Zk9UcTg4U1hCRUdZa2NCVFdQeWhxUnp0SUpzUTdkSHVZYkVLNFUwY3ZaYTZMZ1JwUXVndk5FRGI4eXNObEhibzl0Snh4aHhpcFhnRzN3ZnQzMUZpTVBtaXY1Tm9MSkJQQmpyMGN6Rl9KSGdEN2tSTzFrZjJWMWJlOUo0WVFHNGc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQYzNmYWQyLUhuc243Zk9UcTg4U1hCRUdZa2NCVFdQeWhxUnp0SUpzUTdkSHVZYkVLNFUwY3ZaYTZMZ1JwUXVndk5FRGI4eXNObEhibzl0Snh4aHhpcFhnRzN3ZnQzMUZpTVBtaXY1Tm9MSkJQQmpyMGN6Rl9KSGdEN2tSTzFrZjJWMWJlOUo0WVFHNGc?oc=5\" target=\"_blank\">Territorial Disputes in the South China Sea | Global Conflict Tracker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Council on Foreign Relations</font>",
-      "published": "2020-05-29T00:00:19+00:00",
       "feed_type": "google_news_fallback"
     },
     {
@@ -1335,37 +1362,10 @@
     {
       "category": "Investing & Markets",
       "source": "Morningstar",
-      "title": "Caterpillar Inc (CAT) - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QeGJSYWhKaEIzYmNJdm1TU0Foa29TUE5UbE1iSHFyLW9ZbEpwLUNzR0VnZU94VHhZVmZoOG9zcml3cEpVdHVzb29ZX3VSVEtsTGNWOWhMM0FfblhXZkE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QeGJSYWhKaEIzYmNJdm1TU0Foa29TUE5UbE1iSHFyLW9ZbEpwLUNzR0VnZU94VHhZVmZoOG9zcml3cEpVdHVzb29ZX3VSVEtsTGNWOWhMM0FfblhXZkE?oc=5\" target=\"_blank\">Caterpillar Inc (CAT)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morningstar</font>",
-      "published": "2019-07-15T21:25:27+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "Investing & Markets",
-      "source": "Morningstar",
       "title": "Careers at Morningstar - Morningstar",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTYjh5ZGpDUzNhZ0JVblFNZFRhQnplYTNqMXdFUFJwM2ROQzJiOG9Ta25LZVlFY1Bvcll5NGpWWVdzVVhLMHFNdkN1YUJnSWdJSmVuT2VR?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTYjh5ZGpDUzNhZ0JVblFNZFRhQnplYTNqMXdFUFJwM2ROQzJiOG9Ta25LZVlFY1Bvcll5NGpWWVdzVVhLMHFNdkN1YUJnSWdJSmVuT2VR?oc=5\" target=\"_blank\">Careers at Morningstar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morningstar</font>",
       "published": "2018-12-11T01:03:09+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "CFR Global Conflict Tracker",
-      "title": "CFR Education, the educational arm of the Council on Foreign Relations - CFR Education",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9YM2NLN2lPRmYwYXE4bjRfX3ByYVhWTXZReU9BSG5rMnRhU3VRTXhDMXYxVGlHSlNmWUs2d2ZoVWdPYlE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9YM2NLN2lPRmYwYXE4bjRfX3ByYVhWTXZReU9BSG5rMnRhU3VRTXhDMXYxVGlHSlNmWUs2d2ZoVWdPYlE?oc=5\" target=\"_blank\">CFR Education, the educational arm of the Council on Foreign Relations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CFR Education</font>",
-      "published": "2015-11-05T16:21:18+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "Investing & Markets",
-      "source": "Morningstar",
-      "title": "Indexes Spanning All Major Asset Classes and Themes - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBGdE9abXJNbGNDNkNXdVpsc0NKZFN0eGVxeUpUWVBGSXh3clF5V19yNDdQRU9qd0t5TnlEcmFSZ0h6aXUwRmRR?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTFBGdE9abXJNbGNDNkNXdVpsc0NKZFN0eGVxeUpUWVBGSXh3clF5V19yNDdQRU9qd0t5TnlEcmFSZ0h6aXUwRmRR?oc=5\" target=\"_blank\">Indexes Spanning All Major Asset Classes and Themes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morningstar</font>",
-      "published": "2014-08-15T05:41:28+00:00",
       "feed_type": "google_news_fallback"
     },
     {
