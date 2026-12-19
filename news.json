@@ -1,7 +1,12 @@
 {
-  "updated_at": "2026-12-19T10:33:07.290593+00:00",
-  "item_count": 151,
+  "updated_at": "2026-12-19T15:44:56.905422+00:00",
+  "item_count": 144,
   "failures": [
+    {
+      "source": "AP Politics",
+      "feed_url": "https://news.google.com/rss/search?q=site:apnews.com/politics&hl=en-US&gl=US&ceid=US:en",
+      "error": "<unknown>:2:252: not well-formed (invalid token)"
+    },
     {
       "source": "RAND Corporation",
       "feed_url": "https://www.rand.org/rss.xml",
@@ -9,6 +14,186 @@
     }
   ],
   "items": [
+    {
+      "category": "Investing & Markets",
+      "source": "MarketWatch",
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "summary": "“He’s promised to pay me back in full by the end of March.”",
+      "published": "2026-12-19T15:30:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Investing & Markets",
+      "source": "MarketWatch",
+      "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+      "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+      "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
+      "published": "2026-12-19T15:13:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Crypto",
+      "source": "CoinDesk",
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "summary": "",
+      "published": "2026-12-19T15:00:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Investing & Markets",
+      "source": "MarketWatch",
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+      "published": "2026-12-19T15:00:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Investing & Markets",
+      "source": "MarketWatch",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "summary": "“I cannot get my head around spending.”",
+      "published": "2026-12-19T15:00:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Investing & Markets",
+      "source": "MarketWatch",
+      "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+      "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+      "summary": "How to prepare your kids for those pervasive consumer installment loans.",
+      "published": "2026-12-19T15:00:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Investing & Markets",
+      "source": "MarketWatch",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
+      "published": "2026-12-19T14:30:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "Reuters World",
+      "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5\" target=\"_blank\">French cities ramp up defences on concern new unrest could disrupt Christmas shopping</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-19T14:24:21+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "Reuters World",
+      "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5\" target=\"_blank\">Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-19T14:17:35+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "Investing & Markets",
+      "source": "MarketWatch",
+      "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+      "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+      "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
+      "published": "2026-12-19T14:00:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "Reuters World",
+      "title": "Vance tests 2028 message with young conservatives after Republican midterm losses - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5\" target=\"_blank\">Vance tests 2028 message with young conservatives after Republican midterm losses</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-19T13:44:47+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "Reuters World",
+      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5\" target=\"_blank\">Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-19T13:40:09+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "Investing & Markets",
+      "source": "MarketWatch",
+      "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+      "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+      "summary": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&amp;P 500",
+      "published": "2026-12-19T13:31:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "Reuters World",
+      "title": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1d1UDg1V2d4cDdvcTdFQUx6VmJfMHl4ZzlXN2Q1bndEMU1tTnRmampMbDJEamRUSjQyX2RVa09OZG12MGdpMXJGMm1uLVVENGFYV1M0UFJydG1MeC1paXVVWjU1RWQ2RzZoOG5VYzVNbFBXMy1taHo3cEpMeXVOSVZIS0dMdGF1aHhsUURiZmxrV05wQmdsQS1uamh0OTlBa3J1ci14QVdCdw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1d1UDg1V2d4cDdvcTdFQUx6VmJfMHl4ZzlXN2Q1bndEMU1tTnRmampMbDJEamRUSjQyX2RVa09OZG12MGdpMXJGMm1uLVVENGFYV1M0UFJydG1MeC1paXVVWjU1RWQ2RzZoOG5VYzVNbFBXMy1taHo3cEpMeXVOSVZIS0dMdGF1aHhsUURiZmxrV05wQmdsQS1uamh0OTlBa3J1ci14QVdCdw?oc=5\" target=\"_blank\">Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-19T13:26:20+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "Reuters World",
+      "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5\" target=\"_blank\">Romanian president blames Russia for drone strikes on ships in the Black Sea</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-19T13:12:12+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "Crypto",
+      "source": "CoinDesk",
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "summary": "",
+      "published": "2026-12-19T13:00:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "Crypto",
+      "source": "CoinDesk",
+      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "summary": "",
+      "published": "2026-12-19T12:39:00+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "AI & Technology",
+      "source": "Ars Technica",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "published": "2026-12-19T12:15:32+00:00",
+      "feed_type": "official_or_site_feed"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "Reuters World",
+      "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5\" target=\"_blank\">EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-19T11:57:14+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "Reuters World",
+      "title": "US Treasury lifts sanctions on six companies and nine tankers - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5\" target=\"_blank\">US Treasury lifts sanctions on six companies and nine tankers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-19T09:17:43+00:00",
+      "feed_type": "google_news_fallback"
+    },
     {
       "category": "Crypto",
       "source": "The Block",
@@ -19,30 +204,12 @@
       "feed_type": "official_or_site_feed"
     },
     {
-      "category": "World News & Politics",
-      "source": "Reuters World",
-      "title": "Trump presses South Korea on trade gap, troop costs at summit - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5\" target=\"_blank\">Trump presses South Korea on trade gap, troop costs at summit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-19T05:28:19+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
       "category": "Investing & Markets",
       "source": "Morning Brew",
       "title": "Is ‘Doomsday’ so bad that it will hurt Disney’s stock? - Morning Brew",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMFhVZWFkUDdnblNnQVdQTjlDbWNuVXRUaUNtSjBXakx5TkRuWFhiZjkxeDIwNEkwUmlUMU92em9pc0kybVhGQ1hkR1B3OUxMUlY1bnBNZkVSQWdVekJjbktxdzJsVWREbUtJU0stODBoaEJabkFmd2loeVVtWGhtaldKcmQyZEppaHVUZHFVSQ?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOMFhVZWFkUDdnblNnQVdQTjlDbWNuVXRUaUNtSjBXakx5TkRuWFhiZjkxeDIwNEkwUmlUMU92em9pc0kybVhGQ1hkR1B3OUxMUlY1bnBNZkVSQWdVekJjbktxdzJsVWREbUtJU0stODBoaEJabkFmd2loeVVtWGhtaldKcmQyZEppaHVUZHFVSQ?oc=5\" target=\"_blank\">Is ‘Doomsday’ so bad that it will hurt Disney’s stock?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morning Brew</font>",
       "published": "2026-12-19T05:04:00+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "Reuters World",
-      "title": "FAA imposes ground stop at Los Angeles airport over radar outage - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5\" target=\"_blank\">FAA imposes ground stop at Los Angeles airport over radar outage</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-19T02:34:43+00:00",
       "feed_type": "google_news_fallback"
     },
     {
@@ -64,42 +231,6 @@
       "feed_type": "official_or_site_feed"
     },
     {
-      "category": "World News & Politics",
-      "source": "Reuters World",
-      "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5\" target=\"_blank\">Trump says Bessent, Lutnick 'straightened out' China chip export dispute</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-19T00:34:13+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "Reuters World",
-      "title": "Russia accuses Ukraine of Black Sea escalation - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn?oc=5\" target=\"_blank\">Russia accuses Ukraine of Black Sea escalation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-19T00:33:43+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "Investing & Markets",
-      "source": "MarketWatch",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "summary": "“I cannot get my head around spending.”",
-      "published": "2026-12-19T00:15:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Investing & Markets",
-      "source": "MarketWatch",
-      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "summary": "“He’s promised to pay me back in full by the end of March.”",
-      "published": "2026-12-18T23:45:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
       "category": "AI & Technology",
       "source": "TechCrunch AI",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -116,33 +247,6 @@
       "summary": "",
       "published": "2026-12-18T23:42:28+00:00",
       "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "Reuters World",
-      "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjVrcG00a3FQYjhSckFVYWVSeXhGcWE3WUZqeEtESE51dE5WaDJSNHJVZUVBbmJ0V1pCRmxuNjRkUF9Rb0RrTm9LdzVjdm5ERHk1bFFrRVY5Z2lYazd1WWxyem1aUXFKMUdteV92SjRqdWctczFDSzZ1bW8tTndEUzI1aVdmWWhUR2tiOW1SUzdtZHVIc3g4djJwRWRQTUxKdjBIQUpBbkRHNldmUjl4UTBpYVppVkYw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjVrcG00a3FQYjhSckFVYWVSeXhGcWE3WUZqeEtESE51dE5WaDJSNHJVZUVBbmJ0V1pCRmxuNjRkUF9Rb0RrTm9LdzVjdm5ERHk1bFFrRVY5Z2lYazd1WWxyem1aUXFKMUdteV92SjRqdWctczFDSzZ1bW8tTndEUzI1aVdmWWhUR2tiOW1SUzdtZHVIc3g4djJwRWRQTUxKdjBIQUpBbkRHNldmUjl4UTBpYVppVkYw?oc=5\" target=\"_blank\">UN to pick caretaker chief after no deal on secretary-general, diplomat says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-18T23:39:41+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "Investing & Markets",
-      "source": "MarketWatch",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
-      "published": "2026-12-18T23:32:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "Reuters World",
-      "title": "Nvidia board consulted US national security officials before Huang's return - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5\" target=\"_blank\">Nvidia board consulted US national security officials before Huang's return</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-18T23:27:40+00:00",
-      "feed_type": "google_news_fallback"
     },
     {
       "category": "AI & Technology",
@@ -163,15 +267,6 @@
       "feed_type": "official_or_site_feed"
     },
     {
-      "category": "Investing & Markets",
-      "source": "MarketWatch",
-      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-      "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-      "summary": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
-      "published": "2026-12-18T23:12:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
       "category": "AI & Technology",
       "source": "Ars Technica",
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -179,15 +274,6 @@
       "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
       "published": "2026-12-18T22:55:08+00:00",
       "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "Reuters World",
-      "title": "Trump says a meeting with North Korean leader will be arranged next year - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjBjWGxkVmJ5ZS1mbVB1WW5CaGVpN29Fc284QkdEQWJ1dG0xOTYyRDI3UXJpOVF3Wlc4dTFER0MxdDBDV3BlREtXczgyN1pTdHh0eW1RaEVIRDR3T0ZFajlVeDRQWnBhczhkTUhib0ljM1N0RE9DZTFhWXgwOGdTcDJ6cGJJVnItaEFVWGRBQUI5TEJiYW5VaXpyZF96ekF4OWNpVmhIanFWalhvRGtKYlBicUxlSnVqY3o5aFR3RUQ0SVFQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjBjWGxkVmJ5ZS1mbVB1WW5CaGVpN29Fc284QkdEQWJ1dG0xOTYyRDI3UXJpOVF3Wlc4dTFER0MxdDBDV3BlREtXczgyN1pTdHh0eW1RaEVIRDR3T0ZFajlVeDRQWnBhczhkTUhib0ljM1N0RE9DZTFhWXgwOGdTcDJ6cGJJVnItaEFVWGRBQUI5TEJiYW5VaXpyZF96ekF4OWNpVmhIanFWalhvRGtKYlBicUxlSnVqY3o5aFR3RUQ0SVFQ?oc=5\" target=\"_blank\">Trump says a meeting with North Korean leader will be arranged next year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-18T22:40:24+00:00",
-      "feed_type": "google_news_fallback"
     },
     {
       "category": "AI & Technology",
@@ -208,15 +294,6 @@
       "feed_type": "official_or_site_feed"
     },
     {
-      "category": "Investing & Markets",
-      "source": "MarketWatch",
-      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-      "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-      "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-      "published": "2026-12-18T22:01:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
       "category": "AI & Technology",
       "source": "Ars Technica",
       "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -227,12 +304,12 @@
     },
     {
       "category": "Investing & Markets",
-      "source": "MarketWatch",
-      "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-      "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-      "summary": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
-      "published": "2026-12-18T21:47:00+00:00",
-      "feed_type": "official_or_site_feed"
+      "source": "Morningstar",
+      "title": "Micron Earnings: Lowering Fair Value Estimate on Dangerous Deceleration - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeFBsNklzSjJBSUZlVEFiY0ZVd3R0ODdoYnVtVGtjVnJfa2xKUTlhZXlad1JKYmpsbXhSVHhyWFczeE5KUHBNVUxRb19HQlpMS3RPZ2hELTYxY0JOVnhrX1dFUlBybTgyMWhqUDVFbUpCbHFIVENkUUhyVk9PLVUtalJGU01xd3JFYUtfRzVxSnJDU0FKNTFvcDdJNVhVS2NLX1Y5VQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOeFBsNklzSjJBSUZlVEFiY0ZVd3R0ODdoYnVtVGtjVnJfa2xKUTlhZXlad1JKYmpsbXhSVHhyWFczeE5KUHBNVUxRb19HQlpMS3RPZ2hELTYxY0JOVnhrX1dFUlBybTgyMWhqUDVFbUpCbHFIVENkUUhyVk9PLVUtalJGU01xd3JFYUtfRzVxSnJDU0FKNTFvcDdJNVhVS2NLX1Y5VQ?oc=5\" target=\"_blank\">Micron Earnings: Lowering Fair Value Estimate on Dangerous Deceleration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morningstar</font>",
+      "published": "2026-12-18T21:53:32+00:00",
+      "feed_type": "google_news_fallback"
     },
     {
       "category": "Combat Operations & Modern Warfare",
@@ -242,24 +319,6 @@
       "summary": "<p>Epirus' Leonidas high-power microwave counter-drone system is finally making its operational stateside debut. </p>\n<p>The post <a href=\"https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment\">Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
       "published": "2026-12-18T21:39:15+00:00",
       "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Investing & Markets",
-      "source": "MarketWatch",
-      "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
-      "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-      "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
-      "published": "2026-12-18T21:37:00+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "Reuters World",
-      "title": "Hundreds attend funeral for Chinese immigrant killed on New York subway - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkE2ZEg1dVlXdGt0eGNaNmNZcjlPNDA3cHVhTmJ5ajV2Zk1lSTRuVU5HdGNDaGVQWWpMSFVoUVU4VnhSWWJxWE81MXJ6LWowX2NSY1J2cWtxZGtDeUJNeENsN1duSHJBeW9wZlBMVU9MaGREbFc1VFpWaUlWa1Q4QzhfX0FsZVZpMkV3amthdTBPZWZwelpwS1BIWi1neU0tZTdfQ08wbWFReWNDMDFyT1V3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkE2ZEg1dVlXdGt0eGNaNmNZcjlPNDA3cHVhTmJ5ajV2Zk1lSTRuVU5HdGNDaGVQWWpMSFVoUVU4VnhSWWJxWE81MXJ6LWowX2NSY1J2cWtxZGtDeUJNeENsN1duSHJBeW9wZlBMVU9MaGREbFc1VFpWaUlWa1Q4QzhfX0FsZVZpMkV3amthdTBPZWZwelpwS1BIWi1neU0tZTdfQ08wbWFReWNDMDFyT1V3?oc=5\" target=\"_blank\">Hundreds attend funeral for Chinese immigrant killed on New York subway</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-18T21:18:53+00:00",
-      "feed_type": "google_news_fallback"
     },
     {
       "category": "Crypto",
@@ -304,15 +363,6 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
       "summary": "The partnership comes as tribal nations remain divided over prediction markets and how they should be regulated.",
       "published": "2026-12-18T20:48:09+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Investing & Markets",
-      "source": "MarketWatch",
-      "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
-      "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
-      "summary": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
-      "published": "2026-12-18T20:47:00+00:00",
       "feed_type": "official_or_site_feed"
     },
     {
@@ -439,15 +489,6 @@
       "link": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
       "summary": "Sun says World Liberty's USD1 stablecoin isn't safe to hold; Witkoff calls him a \"serial liar.\" USD1 supply has fallen ~51% in two months.",
       "published": "2026-12-18T18:06:12+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "AI & Technology",
-      "source": "Ars Technica",
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "published": "2026-12-18T17:59:32+00:00",
       "feed_type": "official_or_site_feed"
     },
     {
@@ -703,15 +744,6 @@
       "feed_type": "official_or_site_feed"
     },
     {
-      "category": "Crypto",
-      "source": "CoinDesk",
-      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-      "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-      "summary": "",
-      "published": "2026-12-18T07:52:10+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
       "category": "Investing & Markets",
       "source": "Morning Brew",
       "title": "Videos of OpenAI’s new flagship model are creating privacy headaches - Morning Brew",
@@ -728,15 +760,6 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOM0RqTm1MWGN4UUhrdmV3VGVvSkZDOE1jNk5INGZJS1pzSGpDcjdvTnMyOURzbHBrVEhjQm1tTFVvdXZDMDc4R25WNDFjeUFCX2UxWmU4eGZnSDZRTHVLTGJTSVdmMVE2anlFQzNzQ3NILTJYSWVBbVI0YWtJcVdfTUpnZlVxd0o2MXc?oc=5\" target=\"_blank\">British PM wants to abolish the House of Lords</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morning Brew</font>",
       "published": "2026-12-18T06:01:00+00:00",
       "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "Crypto",
-      "source": "CoinDesk",
-      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-      "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-      "summary": "",
-      "published": "2026-12-18T05:30:56+00:00",
-      "feed_type": "official_or_site_feed"
     },
     {
       "category": "AI & Technology",
@@ -772,15 +795,6 @@
       "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "published": "2026-12-17T22:16:36+00:00",
-      "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Crypto",
-      "source": "CoinDesk",
-      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
-      "link": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
-      "summary": "",
-      "published": "2026-12-17T21:47:02+00:00",
       "feed_type": "official_or_site_feed"
     },
     {
@@ -867,15 +881,6 @@
     {
       "category": "Investing & Markets",
       "source": "Morningstar",
-      "title": "Bank of England Delivers Surprise Interest Rate Hold - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDFRV3pLUU8yMVBYWTcyMlBhQ1N2UlB6ekVwVlAxaENUWDNJTnFleVViV0Yxa1RzZVBsc1l6NjUyNnFNZTY5NWxZN0xjLVRKRlpQckliNVJKSGN3VzM3UUhNZWlrVmhQeGtlNTF4UHJlRDMxaFpqSktXZUQ5bUZ2UVNWbkJUVktzWUNDY1Z3eGRwVVJBdWVLR3B3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDFRV3pLUU8yMVBYWTcyMlBhQ1N2UlB6ekVwVlAxaENUWDNJTnFleVViV0Yxa1RzZVBsc1l6NjUyNnFNZTY5NWxZN0xjLVRKRlpQckliNVJKSGN3VzM3UUhNZWlrVmhQeGtlNTF4UHJlRDMxaFpqSktXZUQ5bUZ2UVNWbkJUVktzWUNDY1Z3eGRwVVJBdWVLR3B3?oc=5\" target=\"_blank\">Bank of England Delivers Surprise Interest Rate Hold</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morningstar</font>",
-      "published": "2026-12-17T16:59:35+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "Investing & Markets",
-      "source": "Morningstar",
       "title": "2027 Tax Info: Key Deadlines, Tax Brackets, and Contribution Limits - Morningstar",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZWcybnM3Y3EwNGROaHNQdHZ6Y0duQUhWamtrTnJqeGdHZ0NieG1wNDBuOHBPU3pfYk1CWFhpc2R6UVo0SDhnMDVPRE1HMHhrYmYzMUtVTEtGZG1vaWhMTUNRTS1CdFp5bWdsYXdNa1RNY0RyeFJuX1UzSV9YZF92YXdFUEtCcDJCcFYyOF9UX1N5ZHhfbGlfNVotUVg1SVFrU0RiZnNSLU4?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZWcybnM3Y3EwNGROaHNQdHZ6Y0duQUhWamtrTnJqeGdHZ0NieG1wNDBuOHBPU3pfYk1CWFhpc2R6UVo0SDhnMDVPRE1HMHhrYmYzMUtVTEtGZG1vaWhMTUNRTS1CdFp5bWdsYXdNa1RNY0RyeFJuX1UzSV9YZF92YXdFUEtCcDJCcFYyOF9UX1N5ZHhfbGlfNVotUVg1SVFrU0RiZnNSLU4?oc=5\" target=\"_blank\">2027 Tax Info: Key Deadlines, Tax Brackets, and Contribution Limits</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morningstar</font>",
@@ -917,15 +922,6 @@
       "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides&#8230;",
       "published": "2026-12-17T11:00:00+00:00",
       "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "Investing & Markets",
-      "source": "Morningstar",
-      "title": "A Cooling AI Investment Boom Will Send Interest Rates Lower - Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbHZ6Q1hsRWc4Ty1GVXhJUFA0TFkwNktiN2cwU2M1Z016aTNqbzM1elhKT0hCLXFrcm9QYlBmbDlKeUFGLUowRU9jMEZjMnNPb2lqRDYxbXdYMkNqRTA3ZjlLalBWV2FQcWRrTno3c1VoZzIzRjA0U19xUWo4eEtvTXRNQ3BBVzl3dTcxaWlCOGxLVlkwSTJDeA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPbHZ6Q1hsRWc4Ty1GVXhJUFA0TFkwNktiN2cwU2M1Z016aTNqbzM1elhKT0hCLXFrcm9QYlBmbDlKeUFGLUowRU9jMEZjMnNPb2lqRDYxbXdYMkNqRTA3ZjlLalBWV2FQcWRrTno3c1VoZzIzRjA0U19xUWo4eEtvTXRNQ3BBVzl3dTcxaWlCOGxLVlkwSTJDeA?oc=5\" target=\"_blank\">A Cooling AI Investment Boom Will Send Interest Rates Lower</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morningstar</font>",
-      "published": "2026-12-17T11:00:00+00:00",
-      "feed_type": "google_news_fallback"
     },
     {
       "category": "Investing & Markets",
@@ -975,19 +971,19 @@
     {
       "category": "Investing & Markets",
       "source": "Morning Brew",
-      "title": "Homebuilder sentiment falls to its lowest level in 15 years - Morning Brew",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMEFBMmxSMVptYzg3OG9SYnp6VjZnVUpVNmxQUnhHeFZRc0tGQnR2T21tRjZfR1lUb0FEaXNEYnBXcm5IMkc2anBNY20xU1FpRzQ1MklLUWo3dHI5NzRuc0RCeGFuNXpVMHF4cWpNaEN3Q3V6NHFVSG8tM0VWOUw5UmJ1akpTc0UxeEE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNMEFBMmxSMVptYzg3OG9SYnp6VjZnVUpVNmxQUnhHeFZRc0tGQnR2T21tRjZfR1lUb0FEaXNEYnBXcm5IMkc2anBNY20xU1FpRzQ1MklLUWo3dHI5NzRuc0RCeGFuNXpVMHF4cWpNaEN3Q3V6NHFVSG8tM0VWOUw5UmJ1akpTc0UxeEE?oc=5\" target=\"_blank\">Homebuilder sentiment falls to its lowest level in 15 years</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morning Brew</font>",
-      "published": "2026-12-17T06:14:00+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "Investing & Markets",
-      "source": "Morning Brew",
       "title": "States sue AI companies for going 2 fast 2 furious - Morning Brew",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVzZwT0dWX0ROUWhaRndwZzAtNUpKTjlnTzdLb3BoakJrRmpGSmpWSl9abGUtVE83STBNU2NuY0JPMDQ2N1dlZXc2alNxMG12Snp3Z1lHc0pzbDRkOXEwNUFTdFdsSFFMc2pLbnV0LWhjSXcwZUU2eUc1ZnBiVVZmTjJYOG0xbENZenI4c2t3UQ?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNVzZwT0dWX0ROUWhaRndwZzAtNUpKTjlnTzdLb3BoakJrRmpGSmpWSl9abGUtVE83STBNU2NuY0JPMDQ2N1dlZXc2alNxMG12Snp3Z1lHc0pzbDRkOXEwNUFTdFdsSFFMc2pLbnV0LWhjSXcwZUU2eUc1ZnBiVVZmTjJYOG0xbENZenI4c2t3UQ?oc=5\" target=\"_blank\">States sue AI companies for going 2 fast 2 furious</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morning Brew</font>",
       "published": "2026-12-17T05:01:00+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "CFR Global Conflict Tracker",
+      "title": "The Biggest Economic Risks of 2027 - Council on Foreign Relations",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNVnhQZGdlNGhDTF9pVktlR0VrRlhZVEIxdWtOSmMyVmhYRjJaQjRlTXRRZTMxWDRYZzY5TTFqZEJjY1RoVDhEeUt3X1h1MzNDeXl1UnFxM0l1SVBQVXEyaHIzallZeFdnalNIX2lKVFk?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBNVnhQZGdlNGhDTF9pVktlR0VrRlhZVEIxdWtOSmMyVmhYRjJaQjRlTXRRZTMxWDRYZzY5TTFqZEJjY1RoVDhEeUt3X1h1MzNDeXl1UnFxM0l1SVBQVXEyaHIzallZeFdnalNIX2lKVFk?oc=5\" target=\"_blank\">The Biggest Economic Risks of 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Council on Foreign Relations</font>",
+      "published": "2026-12-16T22:38:10+00:00",
       "feed_type": "google_news_fallback"
     },
     {
@@ -1025,15 +1021,6 @@
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;",
       "published": "2026-12-16T14:10:00+00:00",
       "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "CFR Global Conflict Tracker",
-      "title": "Latest News – Conflict With Iran | Global Conflict Tracker - Council on Foreign Relations",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdzR2VHlVNzltbUhiXzhPcG95QVYxLXJvbXk0UW5mRng0M3pqNVJCTWNRb3lqUUJDcDRKQm13Q3BDNXpFczk0RUMwbGdMQnY1YnpjcHZsMzlOaG9yemU2SDNLWXJ1b3Y0Znp3aVdVMmVGRl95cXpXYUtFUV9ieDdFejZRMEJFaEo0UjNrQkpXaEVzX203cEZobENhMUplWFNWbVdhdWVUbFBMOWYtejkwTzlaR3g?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPdzR2VHlVNzltbUhiXzhPcG95QVYxLXJvbXk0UW5mRng0M3pqNVJCTWNRb3lqUUJDcDRKQm13Q3BDNXpFczk0RUMwbGdMQnY1YnpjcHZsMzlOaG9yemU2SDNLWXJ1b3Y0Znp3aVdVMmVGRl95cXpXYUtFUV9ieDdFejZRMEJFaEo0UjNrQkpXaEVzX203cEZobENhMUplWFNWbVdhdWVUbFBMOWYtejkwTzlaR3g?oc=5\" target=\"_blank\">Latest News – Conflict With Iran | Global Conflict Tracker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Council on Foreign Relations</font>",
-      "published": "2026-12-16T14:08:11+00:00",
-      "feed_type": "google_news_fallback"
     },
     {
       "category": "Music Production & DJ Industry",
@@ -1079,15 +1066,6 @@
       "summary": "<p>A casual observer may be taken aback by the geopolitical contradictions at play in Sudan. A world that many in the global north see organized into somewhat blurred yet still visible geopolitical blocs of power is turned on its head when it comes to the deadliest conflict in the world today.&#160;For example, in three and a half years of conflict, Moscow, Tehran, Riyadh and Kyiv have somehow found themselves providing support to a common side in Sudan&#8217;s war. And while Egypt relies on the United Arab Emirates for massive investment at home to keep its economy afloat, it simultaneously fights</p>\n<p>The post <a href=\"https://warontherocks.com/how-sudans-conflict-explains-the-world/\">How Sudan’s Conflict Explains the World</a> appeared first on <a href=\"https://warontherocks.com\">War on the Rocks</a>.</p>",
       "published": "2026-12-16T08:30:46+00:00",
       "feed_type": "official_or_site_feed"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "CFR Global Conflict Tracker",
-      "title": "Latest News – Instability in Venezuela | Global Conflict Tracker - Council on Foreign Relations",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVi16ZTFqc2F0aWhsdHYzbUVrR19JLUhsQ2pnUXIyUnA2SjBFM0c5bTk4SW54aVdFS1BfbWFPV2EzZ3lYQW9lV1hzTTQ5Q0RDaTMzOFpCVWpLTXdpQ1VseWJKQ0pKWHZfMGstQnZFa2dnVFk4RUViZXFhYXVyMVQtelBKeUlibGxUX2RGMVhXSGZ2TTg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPVi16ZTFqc2F0aWhsdHYzbUVrR19JLUhsQ2pnUXIyUnA2SjBFM0c5bTk4SW54aVdFS1BfbWFPV2EzZ3lYQW9lV1hzTTQ5Q0RDaTMzOFpCVWpLTXdpQ1VseWJKQ0pKWHZfMGstQnZFa2dnVFk4RUViZXFhYXVyMVQtelBKeUlibGxUX2RGMVhXSGZ2TTg?oc=5\" target=\"_blank\">Latest News – Instability in Venezuela | Global Conflict Tracker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Council on Foreign Relations</font>",
-      "published": "2026-12-16T01:40:11+00:00",
-      "feed_type": "google_news_fallback"
     },
     {
       "category": "Music Production & DJ Industry",
@@ -1153,6 +1131,15 @@
       "feed_type": "google_news_fallback"
     },
     {
+      "category": "Investing & Markets",
+      "source": "Morning Brew",
+      "title": "The low and slow firing of Lisa Cook took a turn - Morning Brew",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU3ZwUllET0JRWWNlSTRzamdaV2w5NVRBdEZEVHlha2QyYUNvcC04TkY4N2x1QnpteldtOU53Y2RsM29rek55aXF3TDdST1RBeUFDSzlESTFxWVhBcTY3c3lDV0Vld3BrOU04RG1DV3k3dG1ZRWJKMW1FakUwclNydXl5S1M5S19Uai1QeA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPU3ZwUllET0JRWWNlSTRzamdaV2w5NVRBdEZEVHlha2QyYUNvcC04TkY4N2x1QnpteldtOU53Y2RsM29rek55aXF3TDdST1RBeUFDSzlESTFxWVhBcTY3c3lDV0Vld3BrOU04RG1DV3k3dG1ZRWJKMW1FakUwclNydXl5S1M5S19Uai1QeA?oc=5\" target=\"_blank\">The low and slow firing of Lisa Cook took a turn</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morning Brew</font>",
+      "published": "2026-12-15T05:01:00+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
       "category": "Weekly Deep Dive",
       "source": "Foreign Affairs",
       "title": "The Age of Great-Power Dysfunction",
@@ -1207,12 +1194,39 @@
       "feed_type": "google_news_fallback"
     },
     {
+      "category": "World News & Politics",
+      "source": "CFR Global Conflict Tracker",
+      "title": "What to Expect From the G20 Summit: A Sherpa’s View - Council on Foreign Relations",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUG9KVV9Db3BleFpPOU1oTlp6X3ZwNXBVSHNQSXlRd3JDMEhzRVRwenI4Ri1wUVktajBhbVB3cVc2X3doLVlMV1QtNFdGSGVlX0hXdFlRWWtRU0ZSMWEzS1RGTVY5RVlOd3lZcjJ1WVZycERpdG9URmV2R05rZlhnWmtjMXo?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQUG9KVV9Db3BleFpPOU1oTlp6X3ZwNXBVSHNQSXlRd3JDMEhzRVRwenI4Ri1wUVktajBhbVB3cVc2X3doLVlMV1QtNFdGSGVlX0hXdFlRWWtRU0ZSMWEzS1RGTVY5RVlOd3lZcjJ1WVZycERpdG9URmV2R05rZlhnWmtjMXo?oc=5\" target=\"_blank\">What to Expect From the G20 Summit: A Sherpa’s View</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Council on Foreign Relations</font>",
+      "published": "2026-12-11T17:02:03+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "World News & Politics",
+      "source": "CFR Global Conflict Tracker",
+      "title": "Prabowo Leads Indonesia Toward the Abyss - Council on Foreign Relations",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vVTVzazRpMUZ2TGFRZklaZnZsVDBldVlFTXFmLW16RXlWalNTSEJKbXFKdHFEVHkxYXBaZkFkZDlRNktaRTA4SFdONEI4NXE1NUgwazlUdUdVQ2lBNElHSVBiMHZuMHQyUEpnSHpHdWtuUDd2amNqRA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1vVTVzazRpMUZ2TGFRZklaZnZsVDBldVlFTXFmLW16RXlWalNTSEJKbXFKdHFEVHkxYXBaZkFkZDlRNktaRTA4SFdONEI4NXE1NUgwazlUdUdVQ2lBNElHSVBiMHZuMHQyUEpnSHpHdWtuUDd2amNqRA?oc=5\" target=\"_blank\">Prabowo Leads Indonesia Toward the Abyss</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Council on Foreign Relations</font>",
+      "published": "2026-12-11T08:00:00+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
       "category": "Investing & Markets",
       "source": "Morning Brew",
       "title": "Federal THC regulations go into effect today, banning most hemp-based edible and drinkable weed - Morning Brew",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZjV3NjR2eGJ2cVItdjdLbm40TWo4MUtrM2VKM3F3dkFjbEFGTGp2ZXFsdmUzUlk0elhZRTh0aG50SHp1aFNkY0pQV1ZoeVBvX2c5WFRoN3Y4MDVyclpOQVpqSFBWOXdxZWFvSXpkSHkzc1RuUEZEaFhmbU9nTnlHTlZBZkVrTHNpTkNqeUdB?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPZjV3NjR2eGJ2cVItdjdLbm40TWo4MUtrM2VKM3F3dkFjbEFGTGp2ZXFsdmUzUlk0elhZRTh0aG50SHp1aFNkY0pQV1ZoeVBvX2c5WFRoN3Y4MDVyclpOQVpqSFBWOXdxZWFvSXpkSHkzc1RuUEZEaFhmbU9nTnlHTlZBZkVrTHNpTkNqeUdB?oc=5\" target=\"_blank\">Federal THC regulations go into effect today, banning most hemp-based edible and drinkable weed</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morning Brew</font>",
       "published": "2026-12-11T06:14:00+00:00",
+      "feed_type": "google_news_fallback"
+    },
+    {
+      "category": "Investing & Markets",
+      "source": "Morningstar",
+      "title": "Diversifying Internationally May Be More Difficult Than You Think. Here are the Best Ways to Go About It - Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZHlwS0VKUndlcW5nNURGaGplWGxYSnRuNHEySkdPYmhRZE9SVVNtT3ZXeFlpbzdVNU5UY2ZaNWRQVFNfY01oYUtzS2s5ck5BQjdsRUxVZkZ1WUQycWdVNGg1Z0tNREdCUTlHdFNHcTRIWURXZkVUVnZEZGZ1cTNwN2xhMkw4eW9EVUV1OUtYX2ZuUHZINE1RTGd3ME9xWi0yYXlRdkZwT1BCZ3ZnZll3UHg0Um5DZUo0LXFxR3BGb2FCeG9hWHZwX1B1TEhTcW4t?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZHlwS0VKUndlcW5nNURGaGplWGxYSnRuNHEySkdPYmhRZE9SVVNtT3ZXeFlpbzdVNU5UY2ZaNWRQVFNfY01oYUtzS2s5ck5BQjdsRUxVZkZ1WUQycWdVNGg1Z0tNREdCUTlHdFNHcTRIWURXZkVUVnZEZGZ1cTNwN2xhMkw4eW9EVUV1OUtYX2ZuUHZINE1RTGd3ME9xWi0yYXlRdkZwT1BCZ3ZnZll3UHg0Um5DZUo0LXFxR3BGb2FCeG9hWHZwX1B1TEhTcW4t?oc=5\" target=\"_blank\">Diversifying Internationally May Be More Difficult Than You Think. Here are the Best Ways to Go About It</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morningstar</font>",
+      "published": "2026-12-02T08:00:00+00:00",
       "feed_type": "google_news_fallback"
     },
     {
@@ -1288,84 +1302,12 @@
       "feed_type": "official_or_site_feed"
     },
     {
-      "category": "World News & Politics",
-      "source": "AP Politics",
-      "title": "Trump’s first 100 days: Steamrolling government, strong-arming allies, igniting trade wars - AP News",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSE9YZU8yQmVFSGo1cm5lc05XV0FBNVZUQm5lQUdZY2JqQi1heVBLbHlpSVcyejV3a05zOS1yVWdDVVM0aVRWSERycHFFZFJXZzhMYy1BVXNKaFRkbDlTVHBVbG1OUUVQaWZrcElJeTFWcDRNNkdyTVU4X2tYWldlWG9hMl9pQlhxTWg1YWtwX3J4eDN1d3hnbm1ieElhT0w5VGNWT1dCWjdvN3h0dmdETGlGdy1HRzFITk5zeFVRWXRDQzNSLVVhRXdxMW9lTEFpNXJYallhdG5KamdKbGxLcA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSE9YZU8yQmVFSGo1cm5lc05XV0FBNVZUQm5lQUdZY2JqQi1heVBLbHlpSVcyejV3a05zOS1yVWdDVVM0aVRWSERycHFFZFJXZzhMYy1BVXNKaFRkbDlTVHBVbG1OUUVQaWZrcElJeTFWcDRNNkdyTVU4X2tYWldlWG9hMl9pQlhxTWg1YWtwX3J4eDN1d3hnbm1ieElhT0w5VGNWT1dCWjdvN3h0dmdETGlGdy1HRzFITk5zeFVRWXRDQzNSLVVhRXdxMW9lTEFpNXJYallhdG5KamdKbGxLcA?oc=5\" target=\"_blank\">Trump’s first 100 days: Steamrolling government, strong-arming allies, igniting trade wars</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AP News</font>",
-      "published": "2025-04-27T07:00:00+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "AP Politics",
-      "title": "New Mississippi legislative maps head to court for approval despite DeSoto lawmakers’ objections - AP News",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZnhtbTBlYVYxRW5oVFlxOEotWW9sVXVmbEJpR01TN0UzdFlhVWpNd2Y4bjBLMlFZaTRsZFRSdUJDdUlTUW9OcnFuelhuZkkzdXJoTm1DRVdnRTl1blByRVhTV3BtbXI1X1pwVnBxRU84LW1CbUFrN3hIbjJtUTkyOVF1eFpLblVqdHNMWU85RkRmOWU1eVNwYl9MNWdmbTE0VEpwdlktb1BlWFlnWjZpbUpabE1lcElFWUJncm9ySmdfRWlXNlVVN0N6MVJ6X0V5?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZnhtbTBlYVYxRW5oVFlxOEotWW9sVXVmbEJpR01TN0UzdFlhVWpNd2Y4bjBLMlFZaTRsZFRSdUJDdUlTUW9OcnFuelhuZkkzdXJoTm1DRVdnRTl1blByRVhTV3BtbXI1X1pwVnBxRU84LW1CbUFrN3hIbjJtUTkyOVF1eFpLblVqdHNMWU85RkRmOWU1eVNwYl9MNWdmbTE0VEpwdlktb1BlWFlnWjZpbUpabE1lcElFWUJncm9ySmdfRWlXNlVVN0N6MVJ6X0V5?oc=5\" target=\"_blank\">New Mississippi legislative maps head to court for approval despite DeSoto lawmakers’ objections</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AP News</font>",
-      "published": "2025-03-06T08:00:00+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "AP Politics",
-      "title": "PHOTO COLLECTION: Pam Bondi Swearing In - AP News",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV2dfS0Q0dHJVNHhTaEJOTEoxbVhEZkp1N1pOTGc5a19udDZkX0Zxalg5SkpTSGctYnJXdjNlQmZtWjNKUmdyMG1iMVpCTGFFaEx1b0J6WXpfenN6aVZNMTJkSkp5MGdISzB0bTNfSF9Rcmo1OUhOdkpnSFlzR3JwUEJtVTA4Y2JtS3Q1X0pmSUo3S21tUXVKWjFza3Z1Zw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQV2dfS0Q0dHJVNHhTaEJOTEoxbVhEZkp1N1pOTGc5a19udDZkX0Zxalg5SkpTSGctYnJXdjNlQmZtWjNKUmdyMG1iMVpCTGFFaEx1b0J6WXpfenN6aVZNMTJkSkp5MGdISzB0bTNfSF9Rcmo1OUhOdkpnSFlzR3JwUEJtVTA4Y2JtS3Q1X0pmSUo3S21tUXVKWjFza3Z1Zw?oc=5\" target=\"_blank\">PHOTO COLLECTION: Pam Bondi Swearing In</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AP News</font>",
-      "published": "2025-02-05T08:00:00+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "AP Politics",
-      "title": "Read the full House ethics report on Matt Gaetz - AP News",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRU13cnhheTJpbFhqMzVsR2I2MktBZE1walpDOFBfX2QtT1NUMHlFMXdscE9WNFFYRkoyVF80QWR1UkprQVAzdzd6TXpSWHdUcWJLR2xLTGRpOE8tcDI5ZmYtZjd4TVBaSGZTSFoxbHFVR3ZaUEd4OW1pREVBckFoVGdkcldod0hTb0tYLUVRSV9fRUdlRGc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNRU13cnhheTJpbFhqMzVsR2I2MktBZE1walpDOFBfX2QtT1NUMHlFMXdscE9WNFFYRkoyVF80QWR1UkprQVAzdzd6TXpSWHdUcWJLR2xLTGRpOE8tcDI5ZmYtZjd4TVBaSGZTSFoxbHFVR3ZaUEd4OW1pREVBckFoVGdkcldod0hTb0tYLUVRSV9fRUdlRGc?oc=5\" target=\"_blank\">Read the full House ethics report on Matt Gaetz</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AP News</font>",
-      "published": "2024-12-23T08:00:00+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
       "category": "Investing & Markets",
       "source": "Morning Brew",
       "title": "Business News and Trends - Morning Brew",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qR0tuT3Y5X1g0V3dKUmdEY3JJNG1ieWFjQjRlYWgzOVI2VjdIM0h5d2tKZVlweHlUQzZ5TmU5QTdwQmN3bFJxNDAyTEJmdw?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qR0tuT3Y5X1g0V3dKUmdEY3JJNG1ieWFjQjRlYWgzOVI2VjdIM0h5d2tKZVlweHlUQzZ5TmU5QTdwQmN3bFJxNDAyTEJmdw?oc=5\" target=\"_blank\">Business News and Trends</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Morning Brew</font>",
       "published": "2024-11-18T18:07:29+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "AP Politics",
-      "title": "As civic knowledge declines, programs work to engage young people in democracy - AP News",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNUxheDl4aGVGR2NrbHZEdlRqWEdJVUVOMEhoTWM2dFVGci04UmVTVFFUZmVRZFJZUFAteGF1OXFqbzBJZGNJcHN2WFo0MTNJcEJ2RjZlWWtJSnEtM1J0eFlnXzFxOWhDTGdVQU9jb3FIUlV5WklkSlQydENKUExJa1hjWXgyRVZHYU5oRnZHZkZaVE8tWEdhMXhwNnFZWUhQbWpxUmdhdWpSMk5qVE9EWXdiUDg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPNUxheDl4aGVGR2NrbHZEdlRqWEdJVUVOMEhoTWM2dFVGci04UmVTVFFUZmVRZFJZUFAteGF1OXFqbzBJZGNJcHN2WFo0MTNJcEJ2RjZlWWtJSnEtM1J0eFlnXzFxOWhDTGdVQU9jb3FIUlV5WklkSlQydENKUExJa1hjWXgyRVZHYU5oRnZHZkZaVE8tWEdhMXhwNnFZWUhQbWpxUmdhdWpSMk5qVE9EWXdiUDg?oc=5\" target=\"_blank\">As civic knowledge declines, programs work to engage young people in democracy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AP News</font>",
-      "published": "2024-09-13T07:00:00+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "AP Politics",
-      "title": "Utah GOP Sen. Mitt Romney won't seek reelection in 2024, marking end to decadeslong political career - AP News",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFU4cE80aWtZOVJJTENvR3FXeUw2WWJxWmpfNHpBbDdQNTAtaUJIYzNCbUZocE5ZeHhqYXpZZmZmMlJqUEs3YU5fdV96cXhFTExySERMWlRfeGhLVk9GWGN5cTRSTlVuNmhwVFMxRWEtOVEwRS1HczdvZ29hUFB1YWpVVFZCVlYyVHVKYmtOWFdpak12OTk4?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFU4cE80aWtZOVJJTENvR3FXeUw2WWJxWmpfNHpBbDdQNTAtaUJIYzNCbUZocE5ZeHhqYXpZZmZmMlJqUEs3YU5fdV96cXhFTExySERMWlRfeGhLVk9GWGN5cTRSTlVuNmhwVFMxRWEtOVEwRS1HczdvZ29hUFB1YWpVVFZCVlYyVHVKYmtOWFdpak12OTk4?oc=5\" target=\"_blank\">Utah GOP Sen. Mitt Romney won't seek reelection in 2024, marking end to decadeslong political career</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AP News</font>",
-      "published": "2023-09-13T07:00:00+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "CFR Global Conflict Tracker",
-      "title": "Civil War in Sudan | Global Conflict Tracker - Council on Foreign Relations",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93b3VSei1NWTdlTUVhWjNaVGpKU2J1WVNZdlFEdFJsUnEzNEpZbXJZVXFyZ1JXcW1OOTdFZTJSbW1SRGZEQXR0U3ZuUkJOUG5ER0lyUHFqY09JWFVBVjVJSXVMM0RvMFp2ZnktdmIzaUFVaGF3UDE0U0daSElwUQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE93b3VSei1NWTdlTUVhWjNaVGpKU2J1WVNZdlFEdFJsUnEzNEpZbXJZVXFyZ1JXcW1OOTdFZTJSbW1SRGZEQXR0U3ZuUkJOUG5ER0lyUHFqY09JWFVBVjVJSXVMM0RvMFp2ZnktdmIzaUFVaGF3UDE0U0daSElwUQ?oc=5\" target=\"_blank\">Civil War in Sudan | Global Conflict Tracker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Council on Foreign Relations</font>",
-      "published": "2023-07-11T17:26:26+00:00",
-      "feed_type": "google_news_fallback"
-    },
-    {
-      "category": "World News & Politics",
-      "source": "AP Politics",
-      "title": "Politics - AP News",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE81bWxMYVBCSFBYSVN6N2ZzYTBqWmp4djJTcXJ3bmJENTl5Z2R1YjVFOEE2ck51Ry1PRFZyUEo0Vk4?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiQEFVX3lxTE81bWxMYVBCSFBYSVN6N2ZzYTBqWmp4djJTcXJ3bmJENTl5Z2R1YjVFOEE2ck51Ry1PRFZyUEo0Vk4?oc=5\" target=\"_blank\">Politics</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AP News</font>",
-      "published": "2020-12-07T16:27:24+00:00",
       "feed_type": "google_news_fallback"
     }
   ]
